@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to Uninstall Stats on Mac Completely (Script, Homebrew and Leftover Files) — Impulsblog</title><meta name="description" content="How to uninstall Stats, the exelban menu bar system monitor, from a Mac: run its bundled uninstall script, remove the fan helper, use brew uninstall –zap, clear eu.exelban.Stats leftovers and check Login Items."><link rel="canonical" href="https://impulsblog.com/how-to-uninstall-stats-mac/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>How to Uninstall Stats on Mac Completely (Script, Homebrew and Leftover Files)</h1><p class="post-meta"><time datetime="2026-12-16">December 16, 2026</time></p><div class="content"><p>To uninstall Stats, the free open-source system monitor for the Mac menu bar, don&#8217;t start by dragging it to the Trash. Stats ships its own uninstall script inside the app, and its developer&#8217;s README says to run it: open Terminal and type <code>sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh</code>. The script quits Stats, removes its fan-control helper (which needs your administrator password), deletes the app and clears its settings. If you installed Stats with Homebrew, <code>brew uninstall --zap --cask stats</code> does a similar job. This guide covers both routes, the manual cleanup if you already deleted the app, and the System Settings lists to check afterward, based on Stats&#8217; GitHub source code, Homebrew&#8217;s published cask and Apple&#8217;s Mac User Guide.</p>
+
+<p><em>This article contains no affiliate links. We read the sources linked in each section and haven&#8217;t added hands-on testing claims. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> December 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: Run Stats&#8217; bundled script before you delete anything: sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh in Terminal. Homebrew users can run brew uninstall &#8211;zap &#8211;cask stats instead. Then check Login Items and Privacy &amp; Security.</strong></p><ul style="margin:0;padding-left:20px"><li><strong>Order matters:</strong> the script lives inside Stats.app, so trashing the app first throws the uninstaller away with it.</li><li><strong>Fan helper:</strong> Stats can install a privileged background helper, eu.exelban.Stats.SMC.Helper; the script and Homebrew remove it as a separate step.</li><li><strong>Fans:</strong> the script says manually controlled fans return to automatic after a reboot.</li><li><strong>Leftovers:</strong> settings live in files named eu.exelban.Stats in your Library folder.</li></ul></div>
+
+<h2>What Stats puts on your Mac</h2>
+
+<p>Stats is more than a single app file, which is why a plain drag-to-Trash can leave pieces behind. From Stats&#8217; source code and Homebrew&#8217;s cask definition, an install can include:</p>
+
+<ul>
+<li><strong>The app:</strong> Stats.app in /Applications. The <a href="https://github.com/exelban/stats#readme" target="_blank" rel="noopener">Stats README</a> says to download Stats.dmg and move the app to the Applications folder, or install it with <code>brew install stats</code>; the Homebrew cask installs it to /Applications/Stats.app (<a href="https://formulae.brew.sh/cask/stats" target="_blank" rel="noopener">Homebrew: stats</a>).</li>
+
+<li><strong>A login item:</strong> Stats&#8217; settings include a Start at login switch (<a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">AppSettings.swift</a>), which on macOS 13 and later registers Stats with macOS&#8217;s login item service (<a href="https://github.com/exelban/stats/blob/master/Kit/helpers.swift" target="_blank" rel="noopener">Kit/helpers.swift</a>).</li>
+
+<li><strong>A fan helper:</strong> a privileged background helper with the label eu.exelban.Stats.SMC.Helper, used to change fan modes and speeds. Its <a href="https://github.com/exelban/stats/blob/master/SMC/Helper/Info.plist" target="_blank" rel="noopener">helper Info.plist</a> names Stats as its only authorized client. Our guide <a href="/is-stats-mac-app-safe/">Is the Stats Mac app safe?</a> explains what the helper does.</li>
+
+<li><strong>A launch agent (some installs):</strong> the uninstall script removes ~/Library/LaunchAgents/eu.exelban.Stats.plist. The README says its headless (SSH) installer registers Stats to launch at login and restart if it stops.</li>
+
+<li><strong>Settings, data and widgets:</strong> files and folders named eu.exelban.Stats or Stats in ~/Library, plus widget containers (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>; <a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON for stats</a>).</li>
+
+<li><strong>A System Stats sign-in (Remote module only):</strong> if you connected the Remote module to a System Stats account, the script deletes two saved keychain items under the service name eu.exelban.Stats.remote (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>).</li>
+
+</ul>
+
+<h2>Step 1: Remove the fan helper from Stats settings (if you installed it)</h2>
+
+<p>If you ever clicked Install fan helper, start inside the app while it&#8217;s still open. Click a Stats item in the menu bar, open Stats&#8217; settings, and look for the Uninstall fan helper row with an Uninstall button (<a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">AppSettings.swift</a>); Stats hides that row once the helper has been removed. According to <a href="https://github.com/exelban/stats/blob/master/Kit/helpers.swift" target="_blank" rel="noopener">Kit/helpers.swift</a>, the button first tries to put every fan back into automatic mode, then unregisters the helper. If it can&#8217;t restore the fans, Stats asks: &#8220;Fans may still be in manual mode. Remove the fan helper anyway?&#8221;</p>
+
+<p>While you&#8217;re in settings, you can also switch off Start at login (<a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">AppSettings.swift</a>). Neither step is strictly required, because the script in Step 2 removes the helper too, but doing it from inside Stats hands the fans back to macOS before the helper disappears. The README notes that fan control is a legacy feature that no longer receives updates or fixes.</p>
+
+<h2>Step 2: Run the uninstall script bundled with Stats</h2>
+
+<p>This is the method the <a href="https://github.com/exelban/stats#readme" target="_blank" rel="noopener">Stats README</a> gives under Uninstall: &#8220;Run the uninstall script bundled with the app (requires administrator privileges to remove the SMC helper).&#8221; Stats&#8217; <a href="https://github.com/exelban/stats/blob/master/Stats.xcodeproj/project.pbxproj" target="_blank" rel="noopener">Stats Xcode project</a> copies <a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a> into the app&#8217;s Resources/Scripts folder, so every downloaded copy carries it.</p>
+
+<ol>
+<li>Open Terminal: click the Spotlight icon in the menu bar and type Terminal, or open /Applications/Utilities and double-click Terminal (<a href="https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac" target="_blank" rel="noopener">Apple Terminal User Guide: Open or quit Terminal</a>).</li>
+
+<li>Type or paste <code>sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh</code> and press Return.</li>
+
+<li>When asked, type your Mac administrator password and press Return.</li>
+
+<li>Wait for the message &#8220;Stats has been uninstalled.&#8221;</li>
+
+</ol>
+
+<p>Reading the script on GitHub (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>), it does the following, in order:</p>
+
+<ul>
+<li>Quits Stats.</li>
+
+<li>Stops the eu.exelban.Stats launch agent and deletes ~/Library/LaunchAgents/eu.exelban.Stats.plist.</li>
+
+<li>Stops the eu.exelban.Stats.SMC.Helper helper and deletes /Library/LaunchDaemons/eu.exelban.Stats.SMC.Helper.plist and /Library/PrivilegedHelperTools/eu.exelban.Stats.SMC.Helper (the script runs these with sudo, which is why it asks for your password).</li>
+
+<li>Deletes Stats.app from /Applications and from the Applications folder in your home folder, if present.</li>
+
+<li>Deletes the two System Stats sign-in items from your keychain.</li>
+
+<li>Deletes ~/Library/Application Support/Stats, the widget containers and the eu.exelban.Stats and eu.exelban.Stats.Widgets preferences.</li>
+
+</ul>
+
+<p>The script deletes the app directly rather than moving it to the Trash, so there&#8217;s no Put Back. Its last line is worth knowing: &#8220;If fan speeds were controlled manually, they will return to automatic control after a reboot.&#8221; If you used custom fan speeds, restart your Mac when it finishes.</p>
+
+<h2>If you installed Stats with Homebrew</h2>
+
+<p>Homebrew&#8217;s cask is simply named <code>stats</code>; as of December 16, 2026 it&#8217;s at version 3.1.4, marked auto-updates, and requires macOS 12 or later (<a href="https://formulae.brew.sh/cask/stats" target="_blank" rel="noopener">Homebrew: stats</a>). Two commands are available:</p>
+
+<ul>
+<li><code>brew uninstall --cask stats</code> quits Stats (bundle ID eu.exelban.Stats), unloads the eu.exelban.Stats.SMC.Helper helper and removes /Applications/Stats.app, per the cask&#8217;s uninstall and app stanzas (<a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON for stats</a>).</li>
+
+<li><code>brew uninstall --zap --cask stats</code> also deletes the helper&#8217;s two files in /Library and trashes 12 paths in ~/Library, including Application Support/Stats, Caches/eu.exelban.Stats, Preferences/eu.exelban.Stats.plist and the widget and LaunchAtLogin containers (<a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON for stats</a>). The <a href="https://docs.brew.sh/Manpage" target="_blank" rel="noopener">Homebrew manpage</a> describes <code>--zap</code> as &#8220;Remove all files associated with a cask,&#8221; adding that it &#8220;May remove files which are shared between applications.&#8221; The <a href="https://docs.brew.sh/Cask-Cookbook" target="_blank" rel="noopener">Homebrew Cask Cookbook</a> says zap is for removing user-specific files.</li>
+
+</ul>
+
+<p>Comparing the two lists, Homebrew&#8217;s zap list doesn&#8217;t include the ~/Library/LaunchAgents/eu.exelban.Stats.plist launch agent or the System Stats keychain items that the bundled script handles (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>; <a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON for stats</a>). If you used the headless installer or the Remote module, run the bundled script before Homebrew, while Stats.app is still installed, or clean those two items up by hand as described below.</p>
+
+<h2>Already dragged Stats to the Trash? Clean up by hand</h2>
+
+<p>If Stats.app is still in the Trash, select it and choose File &gt; Put Back, then run the script in Step 2 (<a href="https://support.apple.com/guide/mac-help/install-and-uninstall-other-apps-mh35835/mac" target="_blank" rel="noopener">Apple Mac User Guide: Install and uninstall apps</a>). If you&#8217;ve emptied the Trash, remove the leftovers manually; Apple notes that deleting an app &#8220;doesn&#8217;t remove any documents or other files that you created with the app&#8221; (<a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>). In Finder, choose Go &gt; Go to Folder and type each path; a tilde (~) stands for your home folder (<a href="https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac" target="_blank" rel="noopener">Apple Mac User Guide: Go directly to a specific folder</a>). These paths come from the Stats script and Homebrew&#8217;s zap list (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>; <a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON for stats</a>):</p>
+
+<ul>
+<li><code>/Library/LaunchDaemons/eu.exelban.Stats.SMC.Helper.plist</code> and <code>/Library/PrivilegedHelperTools/eu.exelban.Stats.SMC.Helper</code> (older-style helper installs; deleting them asks for an administrator password)</li>
+
+<li><code>~/Library/LaunchAgents/eu.exelban.Stats.plist</code></li>
+
+<li><code>~/Library/Application Support/Stats</code></li>
+
+<li><code>~/Library/Preferences/eu.exelban.Stats.plist</code> and <code>~/Library/Preferences/eu.exelban.Stats.Widgets.plist</code></li>
+
+<li><code>~/Library/Caches/eu.exelban.Stats</code>, <code>~/Library/HTTPStorages/eu.exelban.Stats</code> and <code>~/Library/Cookies/eu.exelban.Stats.binarycookies</code></li>
+
+<li><code>~/Library/Containers/eu.exelban.Stats.Widgets</code> and <code>~/Library/Containers/eu.exelban.Stats.LaunchAtLogin</code></li>
+
+</ul>
+
+<p>Not every path will exist on every Mac. Leave other items in those folders alone. To clear a System Stats sign-in, the script runs <code>security delete-generic-password -s eu.exelban.Stats.remote -a access_token</code> and the same command ending in <code>refresh_token</code> in Terminal (<a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">uninstall.sh</a>). Restart afterward so the fans return to automatic control.</p>
+
+<h2>Step 3: Check Login Items and Privacy &amp; Security</h2>
+
+<p>Finish by checking the System Settings lists Stats may appear in. Stats&#8217; <a href="https://github.com/exelban/stats/blob/master/Stats/Supporting%20Files/Info.plist" target="_blank" rel="noopener">Stats Info.plist</a> declares three permission requests: Location (to show the connected Wi-Fi network name and BSSID), Bluetooth (to read Bluetooth device battery levels) and Apple Events (to open a selected day in Calendar).</p>
+
+<ul>
+<li><strong>Login Items &amp; Extensions:</strong> Apple menu &gt; System Settings &gt; General &gt; Login Items &amp; Extensions. Under Open at Login, select Stats and click the remove button. Apple says an item with a warning symbol &#8220;won&#8217;t open automatically because it was moved or deleted&#8221; (<a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Apple Mac User Guide: Login Items &amp; Extensions settings</a>).</li>
+
+<li><strong>Location Services:</strong> System Settings &gt; Privacy &amp; Security &gt; Location Services (<a href="https://support.apple.com/guide/mac-help/allow-apps-to-see-the-location-of-your-mac-mh35873/mac" target="_blank" rel="noopener">Apple Mac User Guide: location access</a>). Turn Stats off if it&#8217;s still listed.</li>
+
+<li><strong>Bluetooth and Automation:</strong> in Privacy &amp; Security, Apple describes Bluetooth as letting apps &#8220;use Bluetooth on this Mac&#8221; and Automation as letting apps &#8220;access and control other apps&#8221; (<a href="https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac" target="_blank" rel="noopener">Apple Mac User Guide: Privacy &amp; Security settings</a>). Switch Stats off in either list if you see it.</li>
+
+</ul>
+
+<p>For a wider audit of what runs when you log in, see our guide to <a href="/how-to-check-mac-login-items-and-extensions/">checking Mac login items and extensions</a>.</p>
+
+<h2>After Stats: what you can still see in the menu bar</h2>
+
+<p>Removing Stats takes away its CPU, memory, disk, network, sensor and battery readouts. macOS can still show battery percentage on its own; see <a href="/how-to-show-battery-percentage-mac-menu-bar/">how to show battery percentage on the Mac menu bar</a>. If you&#8217;re cleaning out other menu bar utilities too, our guide on <a href="/how-to-uninstall-ice-mac/">how to uninstall Ice on Mac</a> follows the same approach. If you&#8217;re removing Stats because of a problem on a new macOS release, note that <a href="https://github.com/exelban/stats/releases" target="_blank" rel="noopener">Stats releases</a> lists v3.1.4 (December 13, 2026) as the latest version, the README supports macOS 12 and newer but not macOS beta versions, and Apple lists macOS 27.3 as current (<a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>); updating may be worth trying first.</p>
+
+<h2>Quick checklist</h2>
+
+<ol>
+<li>In Stats settings, click Uninstall fan helper if you installed it, and switch off Start at login.</li>
+
+<li>Open Terminal and run sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh (or brew uninstall &#8211;zap &#8211;cask stats).</li>
+
+<li>Enter your administrator password when asked.</li>
+
+<li>Restart if you used custom fan speeds.</li>
+
+<li>Remove Stats from Login Items and from Location Services, Bluetooth and Automation if it&#8217;s listed.</li>
+
+<li>If you deleted the app first, remove the eu.exelban.Stats leftovers in ~/Library and the helper files in /Library by hand.</li>
+
+</ol>
+
+<h2>FAQ</h2>
+
+<p><strong>How do I completely uninstall Stats on Mac?</strong><br>Run the uninstall script bundled with the app: open Terminal, type sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh and enter your administrator password. It quits Stats, removes the fan helper and launch agent, deletes the app and clears its settings. Then remove any Stats entries left in Login Items and Privacy &amp; Security.</p>
+
+<p><strong>Can I just drag Stats to the Trash?</strong><br>Apple&#8217;s general method for apps without an uninstaller is to drag them to the Trash, but Stats does have one: a script inside the app. Dragging the app away first discards that script and skips its cleanup of the eu.exelban.Stats.SMC.Helper fan helper, launch agent and settings files, which you&#8217;d then have to remove by hand.</p>
+
+<p><strong>How do I uninstall Stats installed with Homebrew?</strong><br>Run brew uninstall &#8211;cask stats, or brew uninstall &#8211;zap &#8211;cask stats to also delete the helper files and Stats&#8217; files in ~/Library. Homebrew&#8217;s zap list doesn&#8217;t include the launch agent or the System Stats keychain items, so run the bundled script first if you used the headless installer or the Remote module.</p>
+
+<p><strong>Why does the Stats uninstall script ask for my password?</strong><br>The fan helper is a privileged background service. The README says the script requires administrator privileges to remove the SMC helper, and the script uses sudo to stop it and delete its files in /Library.</p>
+
+<p><strong>Will my fans go back to normal after uninstalling Stats?</strong><br>Stats&#8217; Uninstall fan helper button tries to switch fans back to automatic before removing the helper. The uninstall script says that if fan speeds were controlled manually, they return to automatic control after a reboot.</p>
+
+<p><strong>Where does Stats store its settings on Mac?</strong><br>Its preferences are in ~/Library/Preferences/eu.exelban.Stats.plist, and its data is in ~/Library/Application Support/Stats. Homebrew also lists Caches, HTTPStorages, Cookies, Containers and Group Containers entries named eu.exelban.Stats.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I completely uninstall Stats on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Run the uninstall script bundled with the app: open Terminal, type sh /Applications/Stats.app/Contents/Resources/Scripts/uninstall.sh and enter your administrator password. It quits Stats, removes the fan helper and launch agent, deletes the app and clears its settings. Then remove any Stats entries left in Login Items and Privacy & Security."}}, {"@type": "Question", "name": "Can I just drag Stats to the Trash?", "acceptedAnswer": {"@type": "Answer", "text": "Apple's general method for apps without an uninstaller is to drag them to the Trash, but Stats does have one: a script inside the app. Dragging the app away first discards that script and skips its cleanup of the eu.exelban.Stats.SMC.Helper fan helper, launch agent and settings files, which you'd then have to remove by hand."}}, {"@type": "Question", "name": "How do I uninstall Stats installed with Homebrew?", "acceptedAnswer": {"@type": "Answer", "text": "Run brew uninstall --cask stats, or brew uninstall --zap --cask stats to also delete the helper files and Stats' files in ~/Library. Homebrew's zap list doesn't include the launch agent or the System Stats keychain items, so run the bundled script first if you used the headless installer or the Remote module."}}, {"@type": "Question", "name": "Why does the Stats uninstall script ask for my password?", "acceptedAnswer": {"@type": "Answer", "text": "The fan helper is a privileged background service. The README says the script requires administrator privileges to remove the SMC helper, and the script uses sudo to stop it and delete its files in /Library."}}, {"@type": "Question", "name": "Will my fans go back to normal after uninstalling Stats?", "acceptedAnswer": {"@type": "Answer", "text": "Stats' Uninstall fan helper button tries to switch fans back to automatic before removing the helper. The uninstall script says that if fan speeds were controlled manually, they return to automatic control after a reboot."}}, {"@type": "Question", "name": "Where does Stats store its settings on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Its preferences are in ~/Library/Preferences/eu.exelban.Stats.plist, and its data is in ~/Library/Application Support/Stats. Homebrew also lists Caches, HTTPStorages, Cookies, Containers and Group Containers entries named eu.exelban.Stats."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/how-to-uninstall-istat-menus-mac/">How to uninstall iStat Menus on Mac</a> · <a href="/stats-vs-istat-menus/">Stats vs iStat Menus</a> · <a href="/stats-not-showing-in-menu-bar-mac/">Stats not showing in menu bar</a> · <a href="/is-stats-mac-app-safe/">Is the Stats Mac app safe?</a> · <a href="/how-to-uninstall-ice-mac/">How to uninstall Ice on Mac</a> · <a href="/how-to-check-mac-login-items-and-extensions/">How to check Mac login items and extensions</a> · <a href="/how-to-show-battery-percentage-mac-menu-bar/">How to show battery percentage on Mac menu bar</a></p>
+
+<p><em>Sources: <a href="https://github.com/exelban/stats" target="_blank" rel="noopener">Stats on GitHub (exelban/stats)</a>, <a href="https://github.com/exelban/stats#readme" target="_blank" rel="noopener">Stats README</a>, <a href="https://github.com/exelban/stats/releases" target="_blank" rel="noopener">Stats releases</a>, <a href="https://github.com/exelban/stats/blob/master/Kit/scripts/uninstall.sh" target="_blank" rel="noopener">Stats source: uninstall.sh</a>, <a href="https://github.com/exelban/stats/blob/master/Stats.xcodeproj/project.pbxproj" target="_blank" rel="noopener">Stats Xcode project</a>, <a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">Stats source: AppSettings.swift</a>, <a href="https://github.com/exelban/stats/blob/master/Kit/helpers.swift" target="_blank" rel="noopener">Stats source: Kit/helpers.swift</a>, <a href="https://github.com/exelban/stats/blob/master/Stats/Supporting%20Files/Info.plist" target="_blank" rel="noopener">Stats Info.plist</a>, <a href="https://github.com/exelban/stats/blob/master/SMC/Helper/Info.plist" target="_blank" rel="noopener">Stats helper Info.plist</a>, <a href="https://formulae.brew.sh/cask/stats" target="_blank" rel="noopener">Homebrew: stats</a>, <a href="https://formulae.brew.sh/api/cask/stats.json" target="_blank" rel="noopener">Homebrew cask JSON</a>, <a href="https://docs.brew.sh/Manpage" target="_blank" rel="noopener">Homebrew manpage</a>, <a href="https://docs.brew.sh/Cask-Cookbook" target="_blank" rel="noopener">Homebrew Cask Cookbook</a>, <a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>, <a href="https://support.apple.com/guide/mac-help/install-and-uninstall-other-apps-mh35835/mac" target="_blank" rel="noopener">Apple Mac User Guide: Install and uninstall apps</a>, <a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Apple Mac User Guide: Login Items &amp; Extensions settings</a>, <a href="https://support.apple.com/guide/mac-help/allow-apps-to-see-the-location-of-your-mac-mh35873/mac" target="_blank" rel="noopener">Apple Mac User Guide: Location access</a>, <a href="https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac" target="_blank" rel="noopener">Apple Mac User Guide: Privacy &amp; Security settings</a>, <a href="https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac" target="_blank" rel="noopener">Apple Mac User Guide: Go directly to a specific folder</a>, <a href="https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac" target="_blank" rel="noopener">Apple Terminal User Guide: Open or quit Terminal</a>, <a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>. Checked December 16, 2026.</em></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

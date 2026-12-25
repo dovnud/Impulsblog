@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stats Not Showing in the Mac Menu Bar? How to Get the Icons Back — Impulsblog</title><meta name="description" content="Stats menu bar icons not showing on Mac? Allow Stats in System Settings > Menu Bar on macOS 26 and later, check for icons hidden behind the notch, confirm a module and widget are on, update Stats, then reset settings."><link rel="canonical" href="https://impulsblog.com/stats-not-showing-in-menu-bar-mac/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>Stats Not Showing in the Mac Menu Bar? How to Get the Icons Back</h1><p class="post-meta"><time datetime="2026-12-17">December 17, 2026</time></p><div class="content"><p>If Stats, the free open-source system monitor from developer exelban, is running but none of its CPU, memory or network readings appear in the menu bar, the most likely cause on macOS 26 Tahoe and later is a privacy switch, not a bug. Since macOS 26, apps need permission to show items in the menu bar, and the Stats README says the fix is to open System Settings &gt; Menu Bar and turn Stats on. If that switch is already on, the icons are usually hidden behind the MacBook camera notch, turned off inside Stats, or Stats isn&#8217;t running. This guide works through each cause in order, using the Stats README, its GitHub issues and source code, and Apple&#8217;s own support pages.</p>
+
+<p><em>This article contains no affiliate links. We read the sources linked in each section and haven&#8217;t added hands-on testing claims. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> December 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: On macOS 26 or later, open System Settings &gt; Menu Bar and switch Stats on under Allow in the Menu Bar. That is the fix the Stats developer gives for icons that never appear.</strong></p><ul style="margin:0;padding-left:20px"><li><strong>Already allowed?</strong> On a notched MacBook, icons that don&#8217;t fit can sit hidden behind the camera. Hold Command and drag icons to make room, or use fewer Stats widgets.</li><li><strong>No icon at all to click?</strong> Open Stats again from the Applications folder. If it&#8217;s already running, that opens its Settings window.</li><li><strong>Still nothing:</strong> check that at least one module and one widget are on, update to the latest release, and use Reset settings only as a last step.</li></ul></div>
+
+<h2>Quick checklist</h2>
+
+<ol>
+<li>Allow Stats in System Settings &gt; Menu Bar (macOS 26 and later).</li>
+
+<li>Look for icons hidden behind the camera notch, and Command-drag them to make room.</li>
+
+<li>Confirm Stats is running and at least one module and one menu bar widget are turned on.</li>
+
+<li>Check menu bar manager apps (Bartender, Ice, Hidden Bar) aren&#8217;t hiding Stats.</li>
+
+<li>Update Stats and stay on a stable (non-beta) macOS release.</li>
+
+<li>As a last resort, reset Stats&#8217; settings or reinstall it.</li>
+
+</ol>
+
+<h2>1. Allow Stats in System Settings &gt; Menu Bar</h2>
+
+<p>The <a href="https://github.com/exelban/stats#readme" target="_blank" rel="noopener">Stats README</a> has a FAQ entry titled &#8220;Stats icons do not appear in the menu bar.&#8221; It says macOS 26 introduced a new privacy control under System Settings &gt; Menu Bar, that apps must be explicitly allowed there to display menu bar items, and that if Stats is running with at least one module and one widget enabled but none of its icons show up, &#8220;this is almost certainly the cause.&#8221;</p>
+
+<p>The README points to <a href="https://github.com/exelban/stats/issues/3120" target="_blank" rel="noopener">GitHub issue #3120</a>, opened in April 2026 by a user on macOS 26.4 who saw no Stats icons at all. They had already toggled modules, reset preferences and quit Bartender 6. After building Stats from source to debug it, the same user reported the root cause was macOS 26&#8217;s Menu Bar permission. Stats created its menu bar items normally, but they stayed visually hidden until the app was allowed in Menu Bar settings, and that applies to any app that adds menu bar items, not just Stats.</p>
+
+<p>Apple&#8217;s <a href="https://support.apple.com/guide/mac-help/change-menu-bar-settings-mchlad96d366/mac" target="_blank" rel="noopener">Menu Bar settings page</a> describes the same control. To fix it:</p>
+
+<ol>
+<li>Choose Apple menu &gt; System Settings.</li>
+
+<li>Click Menu Bar in the sidebar (you may need to scroll down).</li>
+
+<li>Find the section called Allow in the Menu Bar. Apple describes it as the list of applications that provide menu bar items for extra functionality.</li>
+
+<li>Turn on the switch next to Stats.</li>
+
+</ol>
+
+<p>If you use other menu bar utilities, check them in the same list. The same section controls every third-party app, which is why one update to macOS 26 can make several icons disappear at once. Our guide to <a href="/menu-bar-icons-missing-mac/">missing menu bar icons on Mac</a> covers Apple&#8217;s own items such as Wi-Fi, Bluetooth, Sound and Battery.</p>
+
+<h2>2. Check whether the icons are hidden behind the notch</h2>
+
+<p>On a MacBook Air or MacBook Pro with a camera housing in the screen, the menu bar has less room in the middle. Apple&#8217;s <a href="https://support.apple.com/en-us/102125" target="_blank" rel="noopener">Apple Support article on the camera area</a> says that menu bar items can appear &#8220;blocked or hidden behind the camera housing.&#8221; Stats can add several items at once (one per module, or more if a module has several widgets), so a full menu bar can push some or all of them out of sight.</p>
+
+<p>This has already caught out Stats users. In <a href="https://github.com/exelban/stats/issues/2704" target="_blank" rel="noopener">issue #2704</a> (&#8220;Nothing shows up in the menu bar on macOS 26&#8221;), one reporter later wrote that the order of their menu bar items had shifted and a number of items, including battery status, had ended up hidden behind the notch. Ways to get them back:</p>
+
+<ul>
+<li><strong>Rearrange the menu bar.</strong> The README notes that macOS, not Stats, decides the order of menu bar items, and that it may change after the first restart following installation. To move an icon, hold down Command, drag the icon to a new position, then release Command.</li>
+
+<li><strong>Turn off icons you don&#8217;t need.</strong> Remove other apps&#8217; items, or hide Apple items you rarely use in Menu Bar settings. Our guide on <a href="/how-to-hide-menu-bar-icons-mac/">how to hide menu bar icons on Mac</a> walks through the built-in options.</li>
+
+<li><strong>Use fewer Stats items.</strong> Stats has a Combined modules setting that puts all modules into one menu bar item. Its <a href="https://github.com/exelban/stats/releases" target="_blank" rel="noopener">Stats releases page</a> also show version 3.0.20 (October 2026) adding an option to show only the Stats icon in the menu bar and open a combined popup, and version 3.1.0 (November 2026) adding an option for one widget when combined mode is on.</li>
+
+</ul>
+
+<p>Apple&#8217;s article also describes a &#8220;Scale to fit below built-in camera&#8221; checkbox in an app&#8217;s Get Info window. It moves the whole active screen area below the camera while that app runs, and Apple says the checkbox disappears for apps that developers have updated to work with the camera area. If it isn&#8217;t offered for Stats, making room in the menu bar is the practical fix.</p>
+
+<h2>3. Make sure Stats is running, with a module and a widget on</h2>
+
+<p>Stats is a menu bar-only app. Its <a href="https://github.com/exelban/stats/blob/master/Stats/Supporting%20Files/Info.plist" target="_blank" rel="noopener">Info.plist</a> sets LSUIElement, which is why it doesn&#8217;t show a Dock icon by default. With no menu bar icon either, it can be hard to tell whether it&#8217;s running. Open Activity Monitor and search for Stats, or simply open Stats again from the Applications folder. According to <a href="https://github.com/exelban/stats/blob/master/Stats/AppDelegate.swift" target="_blank" rel="noopener">AppDelegate.swift</a>, opening the app while it&#8217;s already running brings up its Settings window, so you can get to every switch without a menu bar icon. The general settings (<a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">AppSettings.swift</a>) also include a Show icon in dock switch if you&#8217;d like a permanent way back in.</p>
+
+<p>In the Settings window, check that:</p>
+
+<ul>
+<li>At least one module, such as CPU, GPU, RAM, Disk, Sensors, Network, Battery, Bluetooth or Clock, is turned on.</li>
+
+<li>That module has at least one menu bar widget selected. A module can be enabled with no widget showing.</li>
+
+<li>You aren&#8217;t relying on the Battery module on a desktop Mac. Stats&#8217; <a href="https://github.com/exelban/stats/blob/master/Modules/Battery/main.swift" target="_blank" rel="noopener">Battery module source</a> only marks Battery as available when macOS reports a power source, so it won&#8217;t appear on a Mac without a battery.</li>
+
+</ul>
+
+<p>If Stats works until you restart and then vanishes, it isn&#8217;t starting at login. Turn on Start at login in Stats&#8217; settings, then check that Stats is listed and allowed in System Settings &gt; General &gt; <a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Login Items &amp; Extensions</a>.</p>
+
+<h2>4. Rule out menu bar manager apps</h2>
+
+<p>Apps such as Bartender, Ice and Hidden Bar exist to hide menu bar items, so a Stats icon may simply be sitting in their hidden section. Open the manager&#8217;s hidden area or settings and move Stats to the always-visible group, or quit the manager briefly to see whether the icons return. Reporters in Stats issues #3120 and #2823 quit Bartender while troubleshooting. In #3120 that wasn&#8217;t the cause (the Menu Bar permission was), so do step 1 first. If you&#8217;re deciding which manager to keep, see <a href="/how-to-hide-menu-bar-icons-mac/">our guide to hiding menu bar icons</a> for the options.</p>
+
+<h2>5. Update Stats and avoid macOS betas</h2>
+
+<p>The README says Stats supports macOS 12 Monterey and newer, and that beta versions of macOS aren&#8217;t supported, only stable releases. When macOS 26 first shipped, the developer replied in <a href="https://github.com/exelban/stats/issues/2704" target="_blank" rel="noopener">issue #2704</a> that Stats worked out of the box on two Macs he&#8217;d updated, and suggested reports might come from bugs in the betas. Apple&#8217;s <a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple&#8217;s macOS version list</a> lists macOS 27 Golden Gate 27.3 as the latest version as of December 2026.</p>
+
+<p>Stats is updated often, and several recent fixes touch the menu bar. The GitHub releases list v3.1.4 (December 13, 2026) as the latest, with fixes for extra menu bar space next to the Clock and for overlapping widgets in combined modules. Version 3.0.25 (November 2026) fixed a crash on macOS 27.2, and 3.0.24 fixed duplicated menu bar items when combined modules with a single icon were paused. If you&#8217;re on an older build, install the latest release from GitHub, or run brew upgrade stats if you installed it with Homebrew.</p>
+
+<h2>6. Reset Stats settings or reinstall</h2>
+
+<p>If nothing else works, Stats has a Reset settings button in its general settings. Its confirmation message says all application settings will be reset and the application will be restarted. That clears any odd combination of module, widget and combined-mode switches, but you&#8217;ll have to set up your modules again. Note that in issue #3120 a full preferences reset didn&#8217;t help, because the Menu Bar permission was the real cause, so check step 1 again before resetting.</p>
+
+<p>A clean reinstall is the final option. Our guide on <a href="/how-to-uninstall-stats-mac/">how to uninstall Stats on Mac</a> covers the bundled uninstall script and Homebrew&#8217;s zap option. Download Stats again only from its GitHub releases page or Homebrew; our <a href="/is-stats-mac-app-safe/">Stats safety guide</a> explains why those are the sources to trust.</p>
+
+<h2>Not the menu bar? Two related Stats fixes</h2>
+
+<ul>
+<li><strong>Desktop widgets show no data.</strong> The README says that because of a heavy load problem in the macOS process chronod, which handles communication between apps and widgets, Stats turns that communication off by default (<a href="https://github.com/exelban/stats/issues/2733" target="_blank" rel="noopener">issue #2733</a>). Turn on the macOS widgets option in Stats&#8217; settings.</li>
+
+<li><strong>Wi-Fi network name shows Unknown.</strong> macOS needs Location Services permission to read the network name. Per the README, open System Settings &gt; Privacy &amp; Security &gt; Location Services, make sure Location Services is on, turn Stats on, then quit and reopen Stats.</li>
+
+</ul>
+
+<h2>FAQ</h2>
+
+<p><strong>Why are Stats icons not showing in my Mac menu bar?</strong><br>On macOS 26 and later, the most common cause is that Stats isn&#8217;t allowed in System Settings &gt; Menu Bar. The Stats README says that if Stats is running with a module and widget enabled but no icons appear, this is almost certainly the cause. Turn Stats on under Allow in the Menu Bar.</p>
+
+<p><strong>How do I open Stats settings if there is no menu bar icon?</strong><br>Open Stats again from the Applications folder while it&#8217;s running. Stats&#8217; source code opens its Settings window when the app is reopened. You can also turn on Show icon in dock in its settings.</p>
+
+<p><strong>Can the MacBook notch hide Stats icons?</strong><br>Yes. Apple says menu bar items can appear hidden behind the camera housing, and a Stats user reported that battery status and other items were hidden behind the notch after the menu bar order shifted. Command-drag icons to rearrange them, or use fewer items.</p>
+
+<p><strong>How do I change the order of Stats icons in the menu bar?</strong><br>Hold down the Command key, drag the icon to a new spot in the menu bar, then release Command. The Stats README notes that macOS, not Stats, decides the order, which can change after a restart.</p>
+
+<p><strong>Does Stats work on macOS betas?</strong><br>The Stats README says it supports macOS 12 Monterey and newer, and that beta versions of macOS aren&#8217;t supported, only stable releases.</p>
+
+<p><strong>Why does the Stats Battery module not appear on my Mac?</strong><br>Stats only offers the Battery module when macOS reports a power source, so it isn&#8217;t available on Mac desktops without a battery.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are Stats icons not showing in my Mac menu bar?", "acceptedAnswer": {"@type": "Answer", "text": "On macOS 26 and later, the most common cause is that Stats isn't allowed in System Settings > Menu Bar. The Stats README says that if Stats is running with a module and widget enabled but no icons appear, this is almost certainly the cause. Turn Stats on under Allow in the Menu Bar."}}, {"@type": "Question", "name": "How do I open Stats settings if there is no menu bar icon?", "acceptedAnswer": {"@type": "Answer", "text": "Open Stats again from the Applications folder while it's running. Stats' source code opens its Settings window when the app is reopened. You can also turn on Show icon in dock in its settings."}}, {"@type": "Question", "name": "Can the MacBook notch hide Stats icons?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Apple says menu bar items can appear hidden behind the camera housing, and a Stats user reported that battery status and other items were hidden behind the notch after the menu bar order shifted. Command-drag icons to rearrange them, or use fewer items."}}, {"@type": "Question", "name": "How do I change the order of Stats icons in the menu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Hold down the Command key, drag the icon to a new spot in the menu bar, then release Command. The Stats README notes that macOS, not Stats, decides the order, which can change after a restart."}}, {"@type": "Question", "name": "Does Stats work on macOS betas?", "acceptedAnswer": {"@type": "Answer", "text": "The Stats README says it supports macOS 12 Monterey and newer, and that beta versions of macOS aren't supported, only stable releases."}}, {"@type": "Question", "name": "Why does the Stats Battery module not appear on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Stats only offers the Battery module when macOS reports a power source, so it isn't available on Mac desktops without a battery."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/stats-vs-istat-menus/">Stats vs iStat Menus</a> · <a href="/menu-bar-icons-missing-mac/">Menu bar icons missing on Mac</a> · <a href="/is-stats-mac-app-safe/">Is the Stats Mac app safe?</a> · <a href="/how-to-uninstall-stats-mac/">How to uninstall Stats on Mac</a> · <a href="/how-to-hide-menu-bar-icons-mac/">How to hide menu bar icons on Mac</a></p>
+
+<p><em>Sources: <a href="https://github.com/exelban/stats" target="_blank" rel="noopener">Stats on GitHub (exelban/stats)</a>, <a href="https://github.com/exelban/stats#readme" target="_blank" rel="noopener">Stats README</a>, <a href="https://github.com/exelban/stats/releases" target="_blank" rel="noopener">Stats releases</a>, <a href="https://github.com/exelban/stats/issues/3120" target="_blank" rel="noopener">Stats issue #3120</a>, <a href="https://github.com/exelban/stats/issues/2704" target="_blank" rel="noopener">Stats issue #2704</a>, <a href="https://github.com/exelban/stats/issues/2823" target="_blank" rel="noopener">Stats issue #2823</a>, <a href="https://github.com/exelban/stats/issues/2733" target="_blank" rel="noopener">Stats issue #2733</a>, <a href="https://github.com/exelban/stats/blob/master/Stats/Supporting%20Files/Info.plist" target="_blank" rel="noopener">Stats Info.plist</a>, <a href="https://github.com/exelban/stats/blob/master/Stats/AppDelegate.swift" target="_blank" rel="noopener">Stats source: AppDelegate.swift</a>, <a href="https://github.com/exelban/stats/blob/master/Stats/Views/AppSettings.swift" target="_blank" rel="noopener">Stats source: AppSettings.swift</a>, <a href="https://github.com/exelban/stats/blob/master/Modules/Battery/main.swift" target="_blank" rel="noopener">Stats source: Battery module</a>, <a href="https://support.apple.com/guide/mac-help/change-menu-bar-settings-mchlad96d366/mac" target="_blank" rel="noopener">Apple Mac User Guide: Change Menu Bar settings</a>, <a href="https://support.apple.com/en-us/102125" target="_blank" rel="noopener">Apple Support: Adjust an app to appear below the camera area</a>, <a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Apple Mac User Guide: Login Items &amp; Extensions settings</a>, <a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>. Checked December 17, 2026.</em></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

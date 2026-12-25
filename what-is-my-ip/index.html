@@ -1,0 +1,262 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Is My IP Address? Public IP and WebRTC Leak Check</title><meta name="description" content="See your public IP address in the browser via ipify, then compare WebRTC ICE candidates for a possible leak. This is not a DNS leak test."><link rel="canonical" href="https://impulsblog.com/what-is-my-ip/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>What Is My IP Address? Public IP and WebRTC Leak Check</h1><div class="content"><p>Your public IP address is the address websites and services see when you connect to them. This page looks up that address in your browser using the ipify API, then runs a WebRTC check to see whether your browser also exposes other addresses through ICE candidates. Both checks can help you tell whether a VPN is actually changing the address sites see, and whether WebRTC is leaking a different address on the side.</p>
+
+<p><em>This page contains no affiliate links. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>By Impulsblog Editorial.</strong> <strong>Updated:</strong> November 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: compare the public IP with WebRTC candidates</strong></p><ul style="margin:0"><li>The public IPv4 (and, if available, IPv6) lookup uses ipify, a free CORS-friendly API, from your browser.</li><li>The WebRTC panel gathers ICE candidates with Google&#8217;s public STUN server and lists any addresses the browser exposes.</li><li>If a VPN is on, you want those public addresses to match the VPN — not a second, real ISP IP.</li><li>This is not a DNS leak test. For DNS, IPv6 routing and kill-switch steps, see <a href="/vpn-leak-test/">how to check if your VPN is leaking</a>.</li></ul></div>
+
+<div id="ib-ip" class="ib-tool">
+<style>.ib-tool{border:2px solid #1e3a8a;border-radius:8px;padding:20px;margin:24px 0;background:#f5f7ff;color:#111}
+.ib-tool *,.ib-tool *::before,.ib-tool *::after{box-sizing:border-box}
+.ib-tool h3{margin:0 0 12px;font-size:1.2rem;color:#1e3a8a}
+.ib-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:10px 0}
+.ib-field{flex:1 1 180px}
+.ib-checks{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0}
+.ib-tool label{font-weight:600;display:block;margin:0 0 4px}
+.ib-tool label.ib-check{font-weight:500;display:flex;align-items:center;gap:8px;margin:0}
+.ib-out,.ib-tool input[type=text],.ib-tool input[type=password],.ib-tool input[type=number],.ib-tool select{
+  width:100%;font:600 1.05rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  padding:10px 12px;border:1px solid #1e3a8a;border-radius:6px;background:#fff;color:#111
+}
+.ib-out{word-break:break-all;min-height:2.8em;background:#fff}
+.ib-tool input[type=range]{width:100%}
+.ib-tool button{background:#1e3a8a;color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;font-weight:700;margin:8px 8px 0 0}
+.ib-tool button.ib-sec{background:#fff;color:#1e3a8a;border:2px solid #1e3a8a}
+.ib-tool button:disabled{opacity:.6;cursor:not-allowed}
+.ib-tool button:focus,.ib-tool input:focus,.ib-tool select:focus{outline:3px solid #93c5fd;outline-offset:2px}
+.ib-meter{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin:8px 0}
+.ib-meter>span{display:block;height:100%;width:0}
+.ib-note{font-size:.95rem;margin:8px 0 0}
+.ib-ok{color:#14532d}.ib-warn{color:#9a3412}.ib-bad{color:#991b1b}
+.ib-table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;font-size:.95rem}
+.ib-table th,.ib-table td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top;word-break:break-all}
+.ib-noscript{border:2px solid #991b1b;background:#fef2f2;padding:12px 16px;border-radius:8px;margin:16px 0}
+.ib-sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ib-modes{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 12px}</style>
+<noscript><div class="ib-noscript">This tool needs JavaScript, which runs only in your browser. Enable JavaScript to use it.</div></noscript>
+<h3>Public IP and WebRTC check</h3>
+<table class="ib-table">
+  <tbody>
+    <tr><th scope="row">Public IPv4 (ipify)</th><td data-v4>Waiting…</td></tr>
+    <tr><th scope="row">Public IPv6 (ipify)</th><td data-v6>Waiting…</td></tr>
+  </tbody>
+</table>
+<p class="ib-note"><strong>WebRTC ICE candidates</strong> collected with Google&#8217;s public STUN server (<code>stun.l.google.com:19302</code>). A short connection test is sent to that STUN service so the browser can discover reflexive addresses. Impulsblog does not see the result.</p>
+<table class="ib-table">
+  <thead><tr><th>Address</th><th>Candidate type</th><th>Notes</th></tr></thead>
+  <tbody data-rtc><tr><td colspan="3">Waiting…</td></tr></tbody>
+</table>
+<p class="ib-note" data-summary></p>
+<p class="ib-note ib-bad" data-err></p>
+<button type="button" data-run>Run the check again</button>
+</div>
+<script>
+
+(function(){
+function ibReady(fn){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fn);else fn();}
+function ibRandInt(max){
+  if(max<=0)throw new Error("max");
+  var arr=new Uint32Array(1),limit=Math.floor(4294967296/max)*max,x;
+  do{crypto.getRandomValues(arr);x=arr[0];}while(x>=limit);
+  return x%max;
+}
+function ibShuffle(a){
+  var i,j,t;
+  for(i=a.length-1;i>0;i--){j=ibRandInt(i+1);t=a[i];a[i]=a[j];a[j]=t;}
+  return a;
+}
+function ibCopy(text,btn){
+  function ok(){if(btn){var old=btn.getAttribute("data-label")||btn.textContent;btn.textContent="Copied";setTimeout(function(){btn.textContent=old;},1600);}}
+  function fail(){if(btn)btn.textContent="Copy failed — select and copy";}
+  if(navigator.clipboard){
+    if(navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(ok).catch(function(){
+        try{var ta=document.createElement("textarea");ta.value=text;ta.setAttribute("readonly","");ta.style.position="absolute";ta.style.left="-9999px";document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta);ok();}catch(e){fail();}
+      });
+      return;
+    }
+  }
+  fail();
+}
+function ibEntropyLabel(bits){
+  if(bits<28)return {label:"Very weak",color:"#b91c1c",pct:12};
+  if(bits<36)return {label:"Weak",color:"#c2410c",pct:28};
+  if(bits<60)return {label:"Fair",color:"#a16207",pct:50};
+  if(bits<80)return {label:"Strong",color:"#15803d",pct:74};
+  return {label:"Very strong",color:"#166534",pct:100};
+}
+function ibHasCrypto(){if(!window.crypto)return false;return !!crypto.getRandomValues;}
+  function isIpv4(s){return /^\d{1,3}(?:\.\d{1,3}){3}$/.test(s);}
+  function isPrivate(ip){
+    if(!ip)return false;
+    if(/\.local$/i.test(ip))return true;
+    if(isIpv4(ip)){
+      var p=ip.split(".").map(function(n){return parseInt(n,10);});
+      if(p[0]===10||p[0]===127||p[0]===0)return true;
+      if(p[0]===192){if(p[1]===168)return true;}
+      if(p[0]===169){if(p[1]===254)return true;}
+      if(p[0]===172){if(p[1]>=16){if(p[1]<=31)return true;}}
+      return false;
+    }
+    var x=ip.toLowerCase();
+    if(x==="::1"||x==="::")return true;
+    if(x.indexOf("fe80:")===0)return true;
+    if(x.indexOf("fc")===0||x.indexOf("fd")===0)return true;
+    if(x.indexOf("::ffff:")===0){
+      var m=x.split(":").pop();
+      if(m){if(isIpv4(m))return isPrivate(m);}
+    }
+    return false;
+  }
+  function parseCandidate(cand){
+    if(!cand)return null;
+    var s=typeof cand==="string"?cand:(cand.candidate||"");
+    if(!s)return null;
+    var parts=s.split(" ");
+    if(parts.length<6)return null;
+    var typIdx=parts.indexOf("typ");
+    var typ=typIdx>=0?parts[typIdx+1]:"";
+    var address=parts[4];
+    var proto=(parts[2]||"").toLowerCase();
+    return {address:address,typ:typ,protocol:proto,raw:s};
+  }
+  function collectWebRTC(timeoutMs){
+    return new Promise(function(resolve,reject){
+      if(typeof RTCPeerConnection!=="function"){reject(new Error("This browser does not expose RTCPeerConnection, so a WebRTC check cannot run."));return;}
+      var found=[],key={};
+      var pc=new RTCPeerConnection({iceServers:[{urls:"stun:stun.l.google.com:19302"}]});
+      var done=false;
+      function finish(){
+        if(done)return;
+        done=true;
+        try{pc.close();}catch(e){}
+        resolve(found);
+      }
+      try{pc.createDataChannel("ib");}catch(e){}
+      pc.onicecandidate=function(ev){
+        if(!ev)return;
+        if(!ev.candidate){finish();return;}
+        var p=parseCandidate(ev.candidate);
+        if(!p||!p.address)return;
+        if(p.address.indexOf("0.0.0.0")===0)return;
+        var k=p.typ+"|"+p.address+"|"+p.protocol;
+        if(key[k])return;
+        key[k]=1;
+        found.push(p);
+      };
+      pc.onicegatheringstatechange=function(){if(pc.iceGatheringState==="complete")finish();};
+      pc.createOffer().then(function(offer){return pc.setLocalDescription(offer);}).catch(function(e){
+        try{pc.close();}catch(err){}
+        reject(e);
+      });
+      setTimeout(finish,timeoutMs||5000);
+    });
+  }
+  function typLabel(typ){
+    if(typ==="host")return "host (local or mDNS)";
+    if(typ==="srflx")return "srflx (STUN reflexive — often a public address)";
+    if(typ==="prflx")return "prflx (peer reflexive)";
+    if(typ==="relay")return "relay";
+    return typ||"unknown";
+  }
+  ibReady(function(){
+    var root=document.getElementById("ib-ip");
+    if(!root)return;
+    var v4=root.querySelector("[data-v4]");
+    var v6=root.querySelector("[data-v6]");
+    var tbody=root.querySelector("[data-rtc]");
+    var summary=root.querySelector("[data-summary]");
+    var err=root.querySelector("[data-err]");
+    var btn=root.querySelector("[data-run]");
+    function cell(text){var td=document.createElement("td");td.textContent=text;return td;}
+    function run(){
+      err.textContent="";summary.textContent="Running checks…";
+      v4.textContent="Looking up…";v6.textContent="Looking up…";
+      tbody.innerHTML="";
+      btn.disabled=true;
+      var pub4=null,pub6=null;
+      var p4=fetch("https://api.ipify.org?format=json").then(function(r){if(!r.ok)throw new Error("ipify IPv4 lookup failed (HTTP "+r.status+").");return r.json();}).then(function(j){pub4=j.ip;v4.textContent=j.ip||"Not found";}).catch(function(e){v4.textContent="Unavailable";throw e;});
+      var p6=fetch("https://api64.ipify.org?format=json").then(function(r){if(!r.ok)throw new Error("ipify IPv6 lookup failed.");return r.json();}).then(function(j){
+        if(j.ip){ if(j.ip!==pub4){pub6=j.ip;v6.textContent=j.ip;} else {v6.textContent="No separate IPv6 address returned (common if you are on IPv4 only, or if IPv6 is not exposed).";} }
+        else{v6.textContent="No separate IPv6 address returned (common if you are on IPv4 only, or if IPv6 is not exposed).";}
+      }).catch(function(){v6.textContent="IPv6 lookup did not complete. Your public IPv4 lookup may still be valid." ;});
+      var prtc=collectWebRTC(5000).then(function(list){
+        if(!list.length){
+          var tr=document.createElement("tr");tr.appendChild(cell("None found"));tr.appendChild(cell("—"));tr.appendChild(cell("—"));tbody.appendChild(tr);
+          return list;
+        }
+        list.forEach(function(item){
+          var tr=document.createElement("tr");
+          tr.appendChild(cell(item.address));
+          tr.appendChild(cell(typLabel(item.typ)));
+          tr.appendChild(cell(item.protocol+(isPrivate(item.address)?" · private/local":" · looks public")));
+          tbody.appendChild(tr);
+        });
+        return list;
+      });
+      Promise.allSettled([p4,p6,prtc]).then(function(results){
+        btn.disabled=false;
+        var rtc=results[2].status==="fulfilled"?results[2].value:null;
+        var rtcErr=results[2].status==="rejected"?results[2].reason:null;
+        var ipErr=results[0].status==="rejected"?results[0].reason:null;
+        if(ipErr)err.textContent=ipErr.message?ipErr.message:"The public IP lookup could not reach api.ipify.org. A browser extension or network filter may be blocking it.";
+        if(rtcErr)err.textContent=(err.textContent?err.textContent+" ":"")+(rtcErr.message?rtcErr.message:"WebRTC check failed.");
+        var lines=[];
+        if(pub4)lines.push("Public IPv4 reported by ipify: "+pub4+".");
+        if(pub6)lines.push("A distinct IPv6 address was also reported: "+pub6+".");
+        if(rtc){
+          if(rtc.length){
+          var publics=rtc.filter(function(item){return item.address?(!isPrivate(item.address)?(!/\.local$/i.test(item.address)):false):false;});
+          var leaks=publics.filter(function(item){return item.address!==pub4?(item.address!==pub6):false;});
+          if(leaks.length){ if(pub4){
+            lines.push("WebRTC reported a public address that does not match the ipify result ("+leaks.map(function(i){return i.address;}).join(", ")+"). If you expect to be on a VPN, this can be a WebRTC leak of your real public IP — disconnect, check the VPN app, or see the leak-test guide below.");
+          } }else if(publics.length){ if(pub4){
+            lines.push("WebRTC public addresses match the ipify result. That is what you want when a VPN is on: sites and WebRTC agree on the VPN address, not a second public IP.");
+          } }else{
+            lines.push("WebRTC candidates were gathered, but they look local (LAN or mDNS) rather than a second public IP. A 192.168.x.x or .local address is not, by itself, a VPN leak.");
+          }
+          }else{
+          lines.push("No WebRTC candidates were collected. That can happen if WebRTC is disabled, blocked by an extension, or hidden by the browser. It is not proof that a VPN is working.");
+          }
+        }
+        lines.push("This is not a DNS leak test. For DNS, IPv6 routing and kill-switch checks, use the VPN leak-test guide.");
+        summary.textContent=lines.join(" ");
+      });
+    }
+    btn.addEventListener("click",run);
+    run();
+  });
+})();
+
+</script>
+
+<h2>What the public IP lookup shows</h2>
+
+<p>The IPv4 address comes from <code>https://api.ipify.org?format=json</code>. If your network also has IPv6, a second lookup to <code>https://api64.ipify.org?format=json</code> may show an IPv6 address. These requests go to ipify, not to Impulsblog; we do not see your IP from this page. If you are connected to a VPN, the public address should belong to the VPN service, not to your home or mobile ISP. If it still looks like your ISP, the VPN may not be connected, or some traffic may be bypassing it.</p>
+
+<h2>What the WebRTC check can reveal</h2>
+
+<p>WebRTC is the browser technology behind many video and voice calls. To connect peers, the browser gathers ICE candidates, which can include local network addresses and, when a STUN server is used, your public address as seen by that server. This page uses Google&#8217;s public STUN server at <code>stun.l.google.com:19302</code> to collect those candidates. That means a small connection test is sent to Google&#8217;s STUN service — not your browsing history, and not the rest of this page. If a WebRTC candidate shows a public IP that is different from the VPN address ipify reported, that is a classic WebRTC leak. Local addresses such as 192.168.x.x, or hostnames ending in .local, are your LAN or a browser privacy feature (mDNS); they are not the same thing as leaking your ISP&#8217;s public IP.</p>
+
+<p>This is not a complete leak test. A thorough check also includes DNS, IPv6 routing, and a look at your VPN&#8217;s kill switch, which we walk through in our <a href="/vpn-leak-test/">VPN leak test guide</a>. Browser settings, extensions, or a strict VPN app can hide WebRTC candidates; if the check finds none, that is not a failure of your VPN by itself. For help choosing a VPN after you have tested, start with our <a href="/best-vpn/">best VPN</a> guide.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Why does this page call ipify and a STUN server?</strong><br>Your public IP is fetched from api.ipify.org (and api64.ipify.org for IPv6) because that lookup has to come from a service that can see the address your connection arrives from. The WebRTC check uses Google&#8217;s public STUN server to gather ICE candidates. Those requests do not go through Impulsblog, and they are not a browse of the rest of the web.</p>
+
+<p><strong>What is a WebRTC leak?</strong><br>A WebRTC leak is when your browser reveals a public IP address — often your real ISP address — through WebRTC ICE candidates even though other sites see a VPN address. If a candidate&#8217;s public IP does not match the ipify result while a VPN is connected, treat that as a warning and check your VPN app.</p>
+
+<p><strong>If I see a 192.168 or .local address, is my VPN leaking?</strong><br>Not by itself. Addresses in ranges such as 192.168.x.x, 10.x.x.x, or hostnames ending in .local are local network or browser privacy (mDNS) values. A leak, in this test, is a different public IP than the one ipify reports.</p>
+
+<p><strong>Can this test DNS leaks?</strong><br>No. A reliable DNS leak test needs resolvers or test domains that we do not operate from this page. Use our VPN leak-test guide for DNS, IPv6 and kill-switch checks.</p>
+
+<p><strong>Why might the WebRTC table be empty?</strong><br>WebRTC may be disabled, blocked by an extension, or limited by the browser. An empty table is not proof that your VPN works, and it is not a failure of the public IP lookup.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does this page call ipify and a STUN server?", "acceptedAnswer": {"@type": "Answer", "text": "Your public IP is fetched from api.ipify.org (and api64.ipify.org for IPv6) because that lookup has to come from a service that can see the address your connection arrives from. The WebRTC check uses Google's public STUN server to gather ICE candidates. Those requests do not go through Impulsblog, and they are not a browse of the rest of the web."}}, {"@type": "Question", "name": "What is a WebRTC leak?", "acceptedAnswer": {"@type": "Answer", "text": "A WebRTC leak is when your browser reveals a public IP address \u2014 often your real ISP address \u2014 through WebRTC ICE candidates even though other sites see a VPN address. If a candidate's public IP does not match the ipify result while a VPN is connected, treat that as a warning and check your VPN app."}}, {"@type": "Question", "name": "If I see a 192.168 or .local address, is my VPN leaking?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. Addresses in ranges such as 192.168.x.x, 10.x.x.x, or hostnames ending in .local are local network or browser privacy (mDNS) values. A leak, in this test, is a different public IP than the one ipify reports."}}, {"@type": "Question", "name": "Can this test DNS leaks?", "acceptedAnswer": {"@type": "Answer", "text": "No. A reliable DNS leak test needs resolvers or test domains that we do not operate from this page. Use our VPN leak-test guide for DNS, IPv6 and kill-switch checks."}}, {"@type": "Question", "name": "Why might the WebRTC table be empty?", "acceptedAnswer": {"@type": "Answer", "text": "WebRTC may be disabled, blocked by an extension, or limited by the browser. An empty table is not proof that your VPN works, and it is not a failure of the public IP lookup."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/vpn-leak-test/">How to check if your VPN is leaking</a> · <a href="/best-vpn/">Best VPN (2026)</a> · <a href="/vpn-keeps-disconnecting/">VPN keeps disconnecting</a> · <a href="/vpn-not-working-hotel-wifi/">VPN not working on hotel Wi-Fi</a> · <a href="/password-generator/">Strong password generator</a></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

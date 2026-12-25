@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Password Strength Checker: Estimate Strength and Check Breaches Privately</title><meta name="description" content="Estimate password strength in your browser, then optionally check Have I Been Pwned. Only the first five characters of a SHA-1 hash leave the device. Impulsblog never sees the password."><link rel="canonical" href="https://impulsblog.com/password-strength-checker/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>Password Strength Checker: Estimate Strength and Check Breaches Privately</h1><div class="content"><p>This password strength checker estimates how hard a password might be to guess, and it can optionally check whether that password has appeared in a known data breach. Both steps are designed so that Impulsblog never receives the password. The strength score is calculated entirely in your browser. The optional breach check uses Have I Been Pwned&#8217;s k-anonymity range API: your browser hashes the password with SHA-1, then sends only the first five hexadecimal characters of that hash to <code>https://api.pwnedpasswords.com/range/</code>. The full password and the rest of the hash stay on your device. Have I Been Pwned returns a list of hash suffixes that share the same five-character prefix, and your browser looks for a match locally.</p>
+
+<p><em>This page contains no affiliate links. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>By Impulsblog Editorial.</strong> <strong>Updated:</strong> November 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: the password stays on your device</strong></p><ul style="margin:0"><li>Strength is an in-browser estimate (length, character mix, and some common weak patterns).</li><li>The optional breach check sends only a five-character SHA-1 hash prefix to Have I Been Pwned, never the password.</li><li>A match means you should stop using that password. No match is not a green light to reuse it.</li><li>Generate a new unique secret with the <a href="/password-generator/">password generator</a> and store it in a manager.</li></ul></div>
+
+<div id="ib-ps" class="ib-tool">
+<style>.ib-tool{border:2px solid #1e3a8a;border-radius:8px;padding:20px;margin:24px 0;background:#f5f7ff;color:#111}
+.ib-tool *,.ib-tool *::before,.ib-tool *::after{box-sizing:border-box}
+.ib-tool h3{margin:0 0 12px;font-size:1.2rem;color:#1e3a8a}
+.ib-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:10px 0}
+.ib-field{flex:1 1 180px}
+.ib-checks{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0}
+.ib-tool label{font-weight:600;display:block;margin:0 0 4px}
+.ib-tool label.ib-check{font-weight:500;display:flex;align-items:center;gap:8px;margin:0}
+.ib-out,.ib-tool input[type=text],.ib-tool input[type=password],.ib-tool input[type=number],.ib-tool select{
+  width:100%;font:600 1.05rem/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  padding:10px 12px;border:1px solid #1e3a8a;border-radius:6px;background:#fff;color:#111
+}
+.ib-out{word-break:break-all;min-height:2.8em;background:#fff}
+.ib-tool input[type=range]{width:100%}
+.ib-tool button{background:#1e3a8a;color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;font-weight:700;margin:8px 8px 0 0}
+.ib-tool button.ib-sec{background:#fff;color:#1e3a8a;border:2px solid #1e3a8a}
+.ib-tool button:disabled{opacity:.6;cursor:not-allowed}
+.ib-tool button:focus,.ib-tool input:focus,.ib-tool select:focus{outline:3px solid #93c5fd;outline-offset:2px}
+.ib-meter{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin:8px 0}
+.ib-meter>span{display:block;height:100%;width:0}
+.ib-note{font-size:.95rem;margin:8px 0 0}
+.ib-ok{color:#14532d}.ib-warn{color:#9a3412}.ib-bad{color:#991b1b}
+.ib-table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;font-size:.95rem}
+.ib-table th,.ib-table td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top;word-break:break-all}
+.ib-noscript{border:2px solid #991b1b;background:#fef2f2;padding:12px 16px;border-radius:8px;margin:16px 0}
+.ib-sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ib-modes{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 12px}</style>
+<noscript><div class="ib-noscript">This tool needs JavaScript, which runs only in your browser. Enable JavaScript to use it.</div></noscript>
+<h3>Check a password locally</h3>
+<label for="ib-ps-pw">Password</label>
+<div class="ib-row">
+  <div class="ib-field">
+    <input id="ib-ps-pw" type="password" data-pw autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type or paste a password">
+  </div>
+</div>
+<button type="button" class="ib-sec" data-toggle>Show</button>
+<div class="ib-meter" aria-hidden="true"><span data-meter></span></div>
+<p class="ib-note" data-strength></p>
+<ul class="ib-note" data-notes></ul>
+<p class="ib-note">The optional breach check hashes the password in your browser with SHA-1, then sends <strong>only the first five hexadecimal characters</strong> of that hash to Have I Been Pwned&#8217;s range API (<code>api.pwnedpasswords.com/range/</code>). The password itself and the rest of the hash never leave this device. Impulsblog does not receive either one.</p>
+<button type="button" data-check>Check for known breaches</button>
+<p class="ib-note" data-pwn></p>
+<p class="ib-note ib-bad" data-err></p>
+</div>
+<script>
+
+(function(){
+function ibReady(fn){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fn);else fn();}
+function ibRandInt(max){
+  if(max<=0)throw new Error("max");
+  var arr=new Uint32Array(1),limit=Math.floor(4294967296/max)*max,x;
+  do{crypto.getRandomValues(arr);x=arr[0];}while(x>=limit);
+  return x%max;
+}
+function ibShuffle(a){
+  var i,j,t;
+  for(i=a.length-1;i>0;i--){j=ibRandInt(i+1);t=a[i];a[i]=a[j];a[j]=t;}
+  return a;
+}
+function ibCopy(text,btn){
+  function ok(){if(btn){var old=btn.getAttribute("data-label")||btn.textContent;btn.textContent="Copied";setTimeout(function(){btn.textContent=old;},1600);}}
+  function fail(){if(btn)btn.textContent="Copy failed — select and copy";}
+  if(navigator.clipboard){
+    if(navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(ok).catch(function(){
+        try{var ta=document.createElement("textarea");ta.value=text;ta.setAttribute("readonly","");ta.style.position="absolute";ta.style.left="-9999px";document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta);ok();}catch(e){fail();}
+      });
+      return;
+    }
+  }
+  fail();
+}
+function ibEntropyLabel(bits){
+  if(bits<28)return {label:"Very weak",color:"#b91c1c",pct:12};
+  if(bits<36)return {label:"Weak",color:"#c2410c",pct:28};
+  if(bits<60)return {label:"Fair",color:"#a16207",pct:50};
+  if(bits<80)return {label:"Strong",color:"#15803d",pct:74};
+  return {label:"Very strong",color:"#166534",pct:100};
+}
+function ibHasCrypto(){if(!window.crypto)return false;return !!crypto.getRandomValues;}
+  function classesOf(pw){
+    return {
+      lower:/[a-z]/.test(pw),
+      upper:/[A-Z]/.test(pw),
+      num:/[0-9]/.test(pw),
+      sym:/[^A-Za-z0-9]/.test(pw)
+    };
+  }
+  function poolSize(c){
+    var n=0;
+    if(c.lower)n+=26;
+    if(c.upper)n+=26;
+    if(c.num)n+=10;
+    if(c.sym)n+=20;
+    return n||1;
+  }
+  function hasSequence(pw){
+    var s=pw.toLowerCase(),i,a,b,c,asc,desc;
+    if(/(0123|1234|2345|3456|4567|5678|6789|9876|8765|abcd|bcde|cdef|qwer|asdf|zxcv|password|qwerty|letmein|welcome|admin|iloveyou)/.test(s))return true;
+    if(pw.length<3)return false;
+    for(i=0;i<s.length-2;i++){
+      a=s.charCodeAt(i);b=s.charCodeAt(i+1);c=s.charCodeAt(i+2);
+      asc=(b===a+1)?(c===a+2):false;desc=(b===a-1)?(c===a-2):false;
+      if(asc||desc)return true;
+    }
+    return false;
+  }
+  function estimate(pw){
+    if(!pw)return {bits:0,notes:["Enter a password to estimate its strength."],classes:classesOf("")};
+    var c=classesOf(pw),len=pw.length,bits,notes=[],repeat=/(.)\1{2,}/.test(pw),seq=hasSequence(pw);
+    bits=len*Math.log(poolSize(c))/Math.log(2);
+    if(repeat)bits*=0.75;
+    if(seq)bits*=0.7;
+    if(len<8)notes.push("Shorter than 8 characters — too short for almost any account.");
+    else if(len<12)notes.push("Length is modest. 16 or more random characters, or a 5-word passphrase, is a safer default.");
+    var mixed=false;if(c.lower){if(c.upper){if(c.num)mixed=true;}}if(!mixed){if(len<20)notes.push("Mixing lower case, upper case and digits usually helps when the password is not very long.");}
+    if(repeat)notes.push("Repeated characters make a password easier to guess than the raw length suggests.");
+    if(seq)notes.push("A keyboard or alphabetic sequence, or a very common word, weakens the estimate.");
+    if(!notes.length)notes.push("This looks reasonably strong as a unique password — store it in a password manager and do not reuse it.");
+    return {bits:Math.max(0,Math.round(bits)),notes:notes,classes:c};
+  }
+  function toHex(buf){
+    var a=new Uint8Array(buf),i,s="";
+    for(i=0;i<a.length;i++)s+=a[i].toString(16).padStart(2,"0");
+    return s.toUpperCase();
+  }
+  function sha1Hex(str){
+    var data=new TextEncoder().encode(str);
+    return crypto.subtle.digest("SHA-1",data).then(toHex);
+  }
+  function checkPwned(pw){
+    return sha1Hex(pw).then(function(hash){
+      var prefix=hash.slice(0,5),suffix=hash.slice(5);
+      return fetch("https://api.pwnedpasswords.com/range/"+prefix,{headers:{"Add-Padding":"true"}}).then(function(res){
+        if(!res.ok)throw new Error("The Have I Been Pwned range API returned HTTP "+res.status+".");
+        return res.text();
+      }).then(function(text){
+        var lines=text.split(/\r?\n/),i,line,parts,count=0;
+        for(i=0;i<lines.length;i++){
+          line=lines[i];
+          if(!line)continue;
+          parts=line.split(":");
+          if(parts[0]){if(parts[0].trim().toUpperCase()===suffix){count=parseInt(parts[1],10)||0;break;}}
+        }
+        return {prefix:prefix,count:count};
+      });
+    });
+  }
+  ibReady(function(){
+    var root=document.getElementById("ib-ps");
+    if(!root)return;
+    var input=root.querySelector("[data-pw]");
+    var toggle=root.querySelector("[data-toggle]");
+    var meter=root.querySelector("[data-meter]");
+    var st=root.querySelector("[data-strength]");
+    var notes=root.querySelector("[data-notes]");
+    var pwn=root.querySelector("[data-pwn]");
+    var err=root.querySelector("[data-err]");
+    function renderLocal(){
+      var r=estimate(input.value);
+      var s=ibEntropyLabel(r.bits);
+      meter.style.width=(input.value?s.pct:0)+"%";
+      meter.style.background=s.color;
+      st.textContent=input.value?(s.label+" — about "+r.bits+" bits of entropy (estimate)"):"Waiting for a password";
+      notes.innerHTML="";
+      r.notes.forEach(function(t){var li=document.createElement("li");li.textContent=t;notes.appendChild(li);});
+    }
+    input.addEventListener("input",function(){pwn.textContent="";err.textContent="";renderLocal();});
+    toggle.addEventListener("click",function(){
+      var show=input.type==="password";
+      input.type=show?"text":"password";
+      toggle.textContent=show?"Hide":"Show";
+    });
+    root.querySelector("[data-check]").addEventListener("click",function(){
+      var pw=input.value,btn=this;
+      pwn.textContent="";err.textContent="";
+      if(!pw){err.textContent="Enter a password first.";return;}
+      if(!crypto.subtle){err.textContent="This breach check needs a current browser over HTTPS so it can hash the password locally.";return;}if(!window.isSecureContext){err.textContent="This breach check needs a current browser over HTTPS so it can hash the password locally.";return;}
+      btn.disabled=true;btn.textContent="Checking…";
+      checkPwned(pw).then(function(r){
+        if(r.count>0){
+          pwn.className="ib-note ib-bad";
+          pwn.textContent="This password appears in known breach data about "+r.count.toLocaleString()+" times. Only the first five characters of its SHA-1 hash ("+r.prefix+") left your browser. Do not use this password.";
+        }else{
+          pwn.className="ib-note ib-ok";
+          pwn.textContent="No match in the Have I Been Pwned range for this hash prefix ("+r.prefix+"). That does not prove the password is unique or safe to reuse — only that it was not in that dataset.";
+        }
+      }).catch(function(e){
+        var pwnFail="The breach check could not reach api.pwnedpasswords.com. Your password was still not sent; only a five-character hash prefix would have been.";
+        err.textContent=pwnFail;
+        if(e){ if(e.message) err.textContent=e.message; }
+      }).then(function(){btn.disabled=false;btn.textContent="Check for known breaches";});
+    });
+    renderLocal();
+  });
+})();
+
+</script>
+
+<h2>How the strength estimate works</h2>
+
+<p>The local estimate looks at length, the mix of lower case, upper case, digits and symbols, and some common weak patterns such as repeated characters or simple sequences. It then reports an approximate entropy in bits and a label from very weak to very strong. Treat this as a guide. A password can look “strong” because it is long and mixed, and still be a bad choice if you have used it on another site. A short phrase of common words can also be weaker than the label if someone is guessing from a word list. This tool does not replace a password manager or two-factor authentication.</p>
+
+<h2>How the breach check keeps the password local</h2>
+
+<p>Have I Been Pwned maintains a large list of passwords that have appeared in public breach data, stored as SHA-1 hashes. The range API is built so that a client can ask whether any hashes sit in a five-character prefix bucket, without handing over the password or the full hash. We also send the <code>Add-Padding</code> request header, which is Have I Been Pwned&#8217;s recommended way to make the size of the response less revealing. Impulsblog does not log the prefix, does not see the password, and does not run this check unless you click the button.</p>
+
+<p>A match means this password has appeared in a known breach at least once and should not be used. No match means it was not in that dataset — not that it is unique or safe to reuse. SHA-1 is used here only because that is the format the range API provides; the password itself is not stored. If you need a new secret, use the <a href="/password-generator/">password generator</a>, then save it in a manager. Our <a href="/best-password-managers/">password manager guide</a> covers what to look for before you pick one.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Does my password leave the browser?</strong><br>The strength estimate never leaves your browser. If you click the breach-check button, only the first five characters of a SHA-1 hash are sent to api.pwnedpasswords.com. The password and the remaining hash characters stay on your device.</p>
+
+<p><strong>What does k-anonymity mean here?</strong><br>K-anonymity means the server sees only a hash prefix that many other passwords also share, not a unique identifier for your password. Have I Been Pwned returns every hash suffix in that prefix bucket; your browser then looks for a local match.</p>
+
+<p><strong>If there is no match, is the password safe?</strong><br>No match means it was not in that breach dataset. It does not mean the password is unique, strong, or safe to reuse. A new, random password stored in a manager is still the better habit.</p>
+
+<p><strong>Why does the check use SHA-1?</strong><br>Have I Been Pwned&#8217;s public range API indexes passwords as SHA-1 hashes, so the client must use the same function to look up a prefix. The password is not stored, and SHA-1 is used only for this lookup format.</p>
+
+<p><strong>Should I type my master password into this page?</strong><br>The page does not store what you type, but you should only do this on a device and browser you trust. On a shared or untrusted computer, do not enter any password you care about.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does my password leave the browser?", "acceptedAnswer": {"@type": "Answer", "text": "The strength estimate never leaves your browser. If you click the breach-check button, only the first five characters of a SHA-1 hash are sent to api.pwnedpasswords.com. The password and the remaining hash characters stay on your device."}}, {"@type": "Question", "name": "What does k-anonymity mean here?", "acceptedAnswer": {"@type": "Answer", "text": "K-anonymity means the server sees only a hash prefix that many other passwords also share, not a unique identifier for your password. Have I Been Pwned returns every hash suffix in that prefix bucket; your browser then looks for a local match."}}, {"@type": "Question", "name": "If there is no match, is the password safe?", "acceptedAnswer": {"@type": "Answer", "text": "No match means it was not in that breach dataset. It does not mean the password is unique, strong, or safe to reuse. A new, random password stored in a manager is still the better habit."}}, {"@type": "Question", "name": "Why does the check use SHA-1?", "acceptedAnswer": {"@type": "Answer", "text": "Have I Been Pwned's public range API indexes passwords as SHA-1 hashes, so the client must use the same function to look up a prefix. The password is not stored, and SHA-1 is used only for this lookup format."}}, {"@type": "Question", "name": "Should I type my master password into this page?", "acceptedAnswer": {"@type": "Answer", "text": "The page does not store what you type, but you should only do this on a device and browser you trust. On a shared or untrusted computer, do not enter any password you care about."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/password-generator/">Strong password generator</a> · <a href="/best-password-managers/">Best password managers (2026)</a> · <a href="/bitwarden-vs-1password/">Bitwarden vs 1Password</a> · <a href="/bitwarden-vs-proton-pass/">Bitwarden vs Proton Pass</a></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

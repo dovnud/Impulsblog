@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to Uninstall Ice on Mac Completely (Including Homebrew and Leftover Files) — Impulsblog</title><meta name="description" content="How to uninstall Ice, the menu bar manager, from a Mac: quit it, delete Ice.app, remove its login item and privacy permissions, reset menu bar spacing, clear com.jordanbaird.Ice files, or use brew uninstall –zap."><link rel="canonical" href="https://impulsblog.com/how-to-uninstall-ice-mac/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>How to Uninstall Ice on Mac Completely (Including Homebrew and Leftover Files)</h1><p class="post-meta"><time datetime="2026-12-16">December 16, 2026</time></p><div class="content"><p>To uninstall Ice, the free open-source menu bar manager for Mac, quit it and drag Ice.app from your Applications folder to the Trash. Ice doesn&#8217;t ship with an uninstaller, so a clean removal takes three extra minutes: turn off its login item, switch it off in the Accessibility and Screen &amp; System Audio Recording lists, and, if you want nothing left behind, delete four small files in your Library folder. If you installed Ice with Homebrew, one command does most of this. This guide walks through each step, based on Ice&#8217;s GitHub source code, Homebrew&#8217;s published cask for Ice and Apple&#8217;s Mac User Guide.</p>
+
+<p><em>This article contains no affiliate links. We read the sources linked in each section and haven&#8217;t added hands-on testing claims. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> December 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: Quit Ice (right-click its menu bar icon, then Quit Ice), drag Ice.app to the Trash, then switch Ice off in Privacy &amp; Security and Login Items. Homebrew users can run brew uninstall &#8211;zap &#8211;cask jordanbaird-ice instead.</strong></p><ul style="margin:0;padding-left:20px"><li><strong>No uninstaller:</strong> Ice is a single app in /Applications; Apple says to drag such apps to the Trash.</li><li><strong>Leftovers:</strong> Homebrew lists four paths in ~/Library named com.jordanbaird.Ice (caches, HTTP storage, preferences, WebKit data).</li><li><strong>Changed icon spacing?</strong> Reset it in Ice before deleting, because that setting lives in macOS, not in Ice.</li><li><strong>Your icons:</strong> Ice hides them with its own divider items, so they come back into view once Ice is gone.</li></ul></div>
+
+<h2>What Ice puts on your Mac</h2>
+
+<p>Knowing what Ice adds makes it clear what to remove. From Ice&#8217;s source code and Homebrew&#8217;s cask definition, an Ice install can leave these pieces:</p>
+
+<ul>
+<li><strong>The app itself:</strong> Ice.app in your Applications folder. The <a href="https://github.com/jordanbaird/Ice#readme" target="_blank" rel="noopener">Ice README</a> tells you to download Ice.zip from the latest release and move the unzipped app there, and the Homebrew cask installs it to /Applications/Ice.app (<a href="https://formulae.brew.sh/cask/jordanbaird-ice" target="_blank" rel="noopener">Homebrew: jordanbaird-ice</a>).</li>
+
+<li><strong>A login item:</strong> Ice&#8217;s General settings include a Launch at login switch (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/GeneralSettingsPane.swift" target="_blank" rel="noopener">GeneralSettingsPane.swift</a>), built with the <a href="https://github.com/sindresorhus/LaunchAtLogin-Modern" target="_blank" rel="noopener">LaunchAtLogin-Modern</a> package, whose default label is &#8220;Launch at login.&#8221; The Homebrew cask removes a login item named &#8220;Ice&#8221; when it uninstalls (<a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON for jordanbaird-ice</a>).</li>
+
+<li><strong>Privacy permissions:</strong> Ice requires Accessibility and can optionally use Screen Recording. Our guide to <a href="/ice-screen-recording-permission-mac/">Ice and Screen Recording permission</a> explains what each one does.</li>
+
+<li><strong>Settings and caches:</strong> the cask&#8217;s &#8220;zap&#8221; list names four paths: ~/Library/Caches/com.jordanbaird.Ice, ~/Library/HTTPStorages/com.jordanbaird.Ice, ~/Library/Preferences/com.jordanbaird.Ice.plist and ~/Library/WebKit/com.jordanbaird.Ice (<a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON for jordanbaird-ice</a>). The com.jordanbaird.Ice name is Ice&#8217;s bundle identifier.</li>
+
+<li><strong>Possibly, a system-wide spacing change:</strong> if you used Ice&#8217;s beta Menu bar item spacing slider, Ice wrote two macOS settings, covered in Step 1 (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/Spacing/MenuBarItemSpacingManager.swift" target="_blank" rel="noopener">MenuBarItemSpacingManager.swift</a>).</li>
+
+</ul>
+
+<h2>Step 1: Reset menu bar item spacing (only if you changed it)</h2>
+
+<p>This is the step most uninstall guides miss. Ice&#8217;s Menu bar item spacing slider, marked BETA in the <a href="https://github.com/jordanbaird/Ice#readme" target="_blank" rel="noopener">Ice README</a>, doesn&#8217;t store its value inside Ice. According to <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/Spacing/MenuBarItemSpacingManager.swift" target="_blank" rel="noopener">MenuBarItemSpacingManager.swift</a>, applying a spacing value runs the macOS <code>defaults</code> command to write <code>NSStatusItemSpacing</code> and <code>NSStatusItemSelectionPadding</code> to the current host&#8217;s global domain. Those values stay after you delete Ice.</p>
+
+<p>If you never touched the slider, skip this step. If you did, open Ice&#8217;s settings, go to General, and click the circular arrow button next to Menu bar item spacing. Its tooltip reads &#8220;Reset to the default spacing&#8221; (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/GeneralSettingsPane.swift" target="_blank" rel="noopener">GeneralSettingsPane.swift</a>). At the default value, Ice deletes both keys instead of writing new ones. Ice warns that applying this setting &#8220;will relaunch all apps with menu bar items&#8221; and that &#8220;you may need to log out and back in&#8221; for it to apply properly.</p>
+
+<p>Already deleted Ice? You can run the same commands Ice uses, in Terminal: <code>defaults -currentHost delete -globalDomain NSStatusItemSpacing</code> and <code>defaults -currentHost delete -globalDomain NSStatusItemSelectionPadding</code>. Then log out and back in.</p>
+
+<h2>Step 2: Turn off Launch at login, then quit Ice</h2>
+
+<p>While Ice is still open, go to its General settings and switch off Launch at login (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/GeneralSettingsPane.swift" target="_blank" rel="noopener">GeneralSettingsPane.swift</a>). Doing it from inside the app is the tidiest way to clear the login item.</p>
+
+<p>Then quit. Right-click (or Control-click) the Ice icon in the menu bar and choose Quit Ice, or press Command-Q while that menu is open; the menu, with its Quit Ice item and Command-Q shortcut, is defined in <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/ControlItem/ControlItem.swift" target="_blank" rel="noopener">ControlItem.swift</a>. There is also a Quit Ice button at the bottom of the About pane in Ice&#8217;s settings (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/AboutSettingsPane.swift" target="_blank" rel="noopener">AboutSettingsPane.swift</a>). Apple&#8217;s instructions say to quit an app before deleting it, and that if your Mac says the app is in use, make sure it isn&#8217;t open (<a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>).</p>
+
+<h2>Step 3: Move Ice.app to the Trash</h2>
+
+<p>Ice has no Uninstall app or uninstall menu item, so Apple&#8217;s standard method applies. Apple says that if an app doesn&#8217;t include an uninstaller, you drag it from the Applications folder to the Trash, or select it and choose File &gt; Move to Trash (<a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>; <a href="https://support.apple.com/guide/mac-help/install-and-uninstall-other-apps-mh35835/mac" target="_blank" rel="noopener">Apple Mac User Guide: Install and uninstall apps</a>):</p>
+
+<ol>
+<li>Open a Finder window and click Applications in the sidebar.</li>
+
+<li>Find Ice. If you can&#8217;t, search for it with Spotlight and hold Command while you open the result to reveal it in Finder.</li>
+
+<li>Drag Ice to the Trash, or choose File &gt; Move to Trash. Enter an administrator name and password if asked.</li>
+
+<li>Choose Finder &gt; Empty Trash when you&#8217;re sure. Until then, you can select Ice in the Trash and choose File &gt; Put Back.</li>
+
+</ol>
+
+<p>Apple also notes that deleting an app &#8220;doesn&#8217;t remove any documents or other files that you created with the app&#8221; (<a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>). For Ice, the files it created are the preferences and caches in Step 5.</p>
+
+<h2>Step 4: Remove Ice from Privacy &amp; Security and Login Items</h2>
+
+<p>Deleting the app doesn&#8217;t automatically clear every list it appeared in. Check these three places in System Settings:</p>
+
+<ul>
+<li><strong>Accessibility:</strong> Apple menu &gt; System Settings &gt; Privacy &amp; Security &gt; Accessibility. Apple says you can &#8220;turn permission on or off for any app in the list&#8221; (<a href="https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac" target="_blank" rel="noopener">Apple Mac User Guide: Accessibility apps</a>). Switch Ice off.</li>
+
+<li><strong>Screen &amp; System Audio Recording:</strong> in the same Privacy &amp; Security section, click Screen &amp; System Audio Recording and turn Ice off if it&#8217;s listed (<a href="https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac" target="_blank" rel="noopener">Apple Mac User Guide: screen and system audio recording</a>).</li>
+
+<li><strong>Login Items &amp; Extensions:</strong> System Settings &gt; General &gt; Login Items &amp; Extensions. Under Open at Login, select Ice and click the remove button. Apple says an item with a warning symbol next to it &#8220;won&#8217;t open automatically because it was moved or deleted&#8221; (<a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Apple Mac User Guide: Login Items &amp; Extensions settings</a>), which is what a leftover Ice entry looks like after the app is gone.</li>
+
+</ul>
+
+<p>For a wider look at what launches with your Mac, see <a href="/how-to-check-mac-login-items-and-extensions/">how to check Mac login items and extensions</a>.</p>
+
+<h2>Step 5 (optional): Delete Ice&#8217;s leftover files</h2>
+
+<p>These files are small, but they hold your Ice settings. Delete them if you want a clean slate; keep them if you might reinstall Ice and want your settings back. In Finder, choose Go &gt; Go to Folder and type each path; Apple notes that a tilde (~) stands for your home folder (<a href="https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac" target="_blank" rel="noopener">Apple Mac User Guide: Go directly to a specific folder</a>). These are the four paths in Homebrew&#8217;s zap list for Ice (<a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON for jordanbaird-ice</a>):</p>
+
+<ul>
+<li><code>~/Library/Caches/com.jordanbaird.Ice</code></li>
+
+<li><code>~/Library/HTTPStorages/com.jordanbaird.Ice</code></li>
+
+<li><code>~/Library/Preferences/com.jordanbaird.Ice.plist</code></li>
+
+<li><code>~/Library/WebKit/com.jordanbaird.Ice</code></li>
+
+</ul>
+
+<p>Move whichever exist to the Trash. Don&#8217;t delete other items in those folders; they belong to other apps.</p>
+
+<h2>If you installed Ice with Homebrew</h2>
+
+<p>Homebrew&#8217;s cask for Ice is named <code>jordanbaird-ice</code>, with a separate <code>jordanbaird-ice@beta</code> cask for the 0.11.13-dev.2 pre-release (<a href="https://formulae.brew.sh/cask/jordanbaird-ice" target="_blank" rel="noopener">Homebrew: jordanbaird-ice</a>; <a href="https://formulae.brew.sh/cask/jordanbaird-ice@beta" target="_blank" rel="noopener">Homebrew: jordanbaird-ice@beta</a>). Use the name you installed:</p>
+
+<ul>
+<li><code>brew uninstall --cask jordanbaird-ice</code> quits Ice (bundle ID com.jordanbaird.Ice), removes the login item named &#8220;Ice&#8221; and deletes /Applications/Ice.app, per the cask&#8217;s uninstall and app stanzas (<a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON for jordanbaird-ice</a>).</li>
+
+<li><code>brew uninstall --zap --cask jordanbaird-ice</code> also trashes the four ~/Library paths listed in Step 5. The <a href="https://docs.brew.sh/Manpage" target="_blank" rel="noopener">Homebrew manpage</a> describes <code>--zap</code> as &#8220;Remove all files associated with a cask,&#8221; and the <a href="https://docs.brew.sh/Cask-Cookbook" target="_blank" rel="noopener">Homebrew Cask Cookbook</a> says zap is never run unless you ask for it.</li>
+
+<li>For the beta, replace the name with <code>jordanbaird-ice@beta</code>. The two casks conflict with each other, so you&#8217;ll only have one (<a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON for jordanbaird-ice</a>).</li>
+
+</ul>
+
+<p>Homebrew doesn&#8217;t touch Privacy &amp; Security, so still do Step 4. Also do Step 1 first if you changed menu bar item spacing.</p>
+
+<h2>What happens to your hidden menu bar icons</h2>
+
+<p>Nothing is lost. Ice hides icons by widening its own divider item in the menu bar to 10,000 points, which pushes the items to its left out of view (<a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/ControlItem/ControlItem.swift" target="_blank" rel="noopener">ControlItem.swift</a>). Its <a href="https://github.com/jordanbaird/Ice/blob/main/FREQUENT_ISSUES.md" target="_blank" rel="noopener">Ice Frequent Issues page</a> page says plainly that &#8220;Ice does not have the ability to move or remove items.&#8221; Once Ice has quit, its divider items leave the menu bar with it, so icons it was hiding have room to appear again.</p>
+
+<h2>Uninstalling because Ice stopped working?</h2>
+
+<p>If you&#8217;re removing Ice because of problems on a newer macOS version, it helps to know where the project stands. As of December 16, 2026, <a href="https://github.com/jordanbaird/Ice/releases" target="_blank" rel="noopener">Ice releases</a> lists 0.11.12 (October 29, 2024) as the latest stable release and 0.11.13-dev.2 (September 16, 2025), labeled for the macOS Tahoe beta, as the newest pre-release; the main branch&#8217;s newest commit is dated September 20, 2025. Apple lists macOS 27 Golden Gate 27.3 as the current version (<a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>). Our guide to <a href="/ice-alternatives-mac/">Ice alternatives for Mac</a> compares replacements, and <a href="/is-ice-mac-safe/">Is Ice safe for Mac?</a> covers the project&#8217;s status in more detail. If you&#8217;re switching apps, finish removing Ice first so you aren&#8217;t running two menu bar managers at once.</p>
+
+<h2>Quick checklist</h2>
+
+<ol>
+<li>Reset Menu bar item spacing in Ice if you changed it.</li>
+
+<li>Switch off Launch at login in Ice&#8217;s General settings.</li>
+
+<li>Right-click the Ice icon and choose Quit Ice.</li>
+
+<li>Drag Ice.app from Applications to the Trash (or run brew uninstall &#8211;cask jordanbaird-ice).</li>
+
+<li>Switch Ice off in Accessibility and Screen &amp; System Audio Recording.</li>
+
+<li>Remove any Ice entry from Login Items &amp; Extensions.</li>
+
+<li>Optionally delete the four com.jordanbaird.Ice files in ~/Library, then empty the Trash.</li>
+
+</ol>
+
+<h2>FAQ</h2>
+
+<p><strong>How do I completely uninstall Ice on Mac?</strong><br>Quit Ice, drag Ice.app from Applications to the Trash, switch Ice off in Privacy &amp; Security &gt; Accessibility and Screen &amp; System Audio Recording, remove it from Login Items, and delete the com.jordanbaird.Ice files in ~/Library/Caches, ~/Library/HTTPStorages, ~/Library/Preferences and ~/Library/WebKit. If you changed menu bar item spacing in Ice, reset it before deleting the app.</p>
+
+<p><strong>Does Ice have an uninstaller?</strong><br>No. Ice is a single app with no Uninstall app or uninstall option. Apple says apps without an uninstaller can be removed by dragging them from the Applications folder to the Trash.</p>
+
+<p><strong>How do I uninstall Ice installed with Homebrew?</strong><br>Run brew uninstall &#8211;cask jordanbaird-ice, or add &#8211;zap to also remove Ice&#8217;s preferences and caches. Use jordanbaird-ice@beta if you installed the beta. Then remove Ice from Privacy &amp; Security yourself, because Homebrew doesn&#8217;t change those settings.</p>
+
+<p><strong>Will my hidden menu bar icons come back after I uninstall Ice?</strong><br>Yes, they should. Ice hides icons by widening its own divider item, and its documentation says it can&#8217;t move or remove other apps&#8217; items. When Ice quits, its dividers leave the menu bar, so the icons have room to appear again.</p>
+
+<p><strong>Why is my menu bar spacing still different after deleting Ice?</strong><br>Ice&#8217;s beta spacing slider writes NSStatusItemSpacing and NSStatusItemSelectionPadding to macOS&#8217;s global settings. Reset the slider in Ice before uninstalling, or delete both keys in Terminal with defaults -currentHost delete -globalDomain followed by the key name, then log out and back in.</p>
+
+<p><strong>Where does Ice store its settings on Mac?</strong><br>Its preferences are in ~/Library/Preferences/com.jordanbaird.Ice.plist. Homebrew also lists Caches, HTTPStorages and WebKit folders named com.jordanbaird.Ice in your Library folder.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I completely uninstall Ice on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Quit Ice, drag Ice.app from Applications to the Trash, switch Ice off in Privacy & Security > Accessibility and Screen & System Audio Recording, remove it from Login Items, and delete the com.jordanbaird.Ice files in ~/Library/Caches, ~/Library/HTTPStorages, ~/Library/Preferences and ~/Library/WebKit. If you changed menu bar item spacing in Ice, reset it before deleting the app."}}, {"@type": "Question", "name": "Does Ice have an uninstaller?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ice is a single app with no Uninstall app or uninstall option. Apple says apps without an uninstaller can be removed by dragging them from the Applications folder to the Trash."}}, {"@type": "Question", "name": "How do I uninstall Ice installed with Homebrew?", "acceptedAnswer": {"@type": "Answer", "text": "Run brew uninstall --cask jordanbaird-ice, or add --zap to also remove Ice's preferences and caches. Use jordanbaird-ice@beta if you installed the beta. Then remove Ice from Privacy & Security yourself, because Homebrew doesn't change those settings."}}, {"@type": "Question", "name": "Will my hidden menu bar icons come back after I uninstall Ice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, they should. Ice hides icons by widening its own divider item, and its documentation says it can't move or remove other apps' items. When Ice quits, its dividers leave the menu bar, so the icons have room to appear again."}}, {"@type": "Question", "name": "Why is my menu bar spacing still different after deleting Ice?", "acceptedAnswer": {"@type": "Answer", "text": "Ice's beta spacing slider writes NSStatusItemSpacing and NSStatusItemSelectionPadding to macOS's global settings. Reset the slider in Ice before uninstalling, or delete both keys in Terminal with defaults -currentHost delete -globalDomain followed by the key name, then log out and back in."}}, {"@type": "Question", "name": "Where does Ice store its settings on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Its preferences are in ~/Library/Preferences/com.jordanbaird.Ice.plist. Homebrew also lists Caches, HTTPStorages and WebKit folders named com.jordanbaird.Ice in your Library folder."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/how-to-uninstall-istat-menus-mac/">How to uninstall iStat Menus on Mac</a> · <a href="/how-to-uninstall-stats-mac/">How to uninstall Stats on Mac</a> · <a href="/is-ice-mac-safe/">Is Ice safe for Mac?</a> · <a href="/ice-screen-recording-permission-mac/">Ice Screen Recording permission</a> · <a href="/ice-alternatives-mac/">Ice alternatives for Mac</a> · <a href="/how-to-check-mac-login-items-and-extensions/">How to check Mac login items and extensions</a></p>
+
+<p><em>Sources: <a href="https://github.com/jordanbaird/Ice" target="_blank" rel="noopener">Ice on GitHub (jordanbaird/Ice)</a>, <a href="https://github.com/jordanbaird/Ice#readme" target="_blank" rel="noopener">Ice README</a>, <a href="https://github.com/jordanbaird/Ice/releases" target="_blank" rel="noopener">Ice releases</a>, <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/ControlItem/ControlItem.swift" target="_blank" rel="noopener">Ice source: ControlItem.swift</a>, <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/MenuBar/Spacing/MenuBarItemSpacingManager.swift" target="_blank" rel="noopener">Ice source: MenuBarItemSpacingManager.swift</a>, <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/GeneralSettingsPane.swift" target="_blank" rel="noopener">Ice source: GeneralSettingsPane.swift</a>, <a href="https://github.com/jordanbaird/Ice/blob/main/Ice/Settings/SettingsPanes/AboutSettingsPane.swift" target="_blank" rel="noopener">Ice source: AboutSettingsPane.swift</a>, <a href="https://github.com/jordanbaird/Ice/blob/main/FREQUENT_ISSUES.md" target="_blank" rel="noopener">Ice Frequent Issues</a>, <a href="https://github.com/jordanbaird/Ice/commits/main" target="_blank" rel="noopener">Ice commit history</a>, <a href="https://github.com/sindresorhus/LaunchAtLogin-Modern" target="_blank" rel="noopener">LaunchAtLogin-Modern</a>, <a href="https://formulae.brew.sh/cask/jordanbaird-ice" target="_blank" rel="noopener">Homebrew: jordanbaird-ice</a>, <a href="https://formulae.brew.sh/cask/jordanbaird-ice@beta" target="_blank" rel="noopener">Homebrew: jordanbaird-ice@beta</a>, <a href="https://formulae.brew.sh/api/cask/jordanbaird-ice.json" target="_blank" rel="noopener">Homebrew cask JSON</a>, <a href="https://docs.brew.sh/Manpage" target="_blank" rel="noopener">Homebrew manpage</a>, <a href="https://docs.brew.sh/Cask-Cookbook" target="_blank" rel="noopener">Homebrew Cask Cookbook</a>, <a href="https://support.apple.com/en-us/102610" target="_blank" rel="noopener">Apple Support: Delete or uninstall apps on Mac</a>, <a href="https://support.apple.com/guide/mac-help/install-and-uninstall-other-apps-mh35835/mac" target="_blank" rel="noopener">Apple Mac User Guide: Install and uninstall apps</a>, <a href="https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac" target="_blank" rel="noopener">Apple Mac User Guide: Login Items &amp; Extensions settings</a>, <a href="https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac" target="_blank" rel="noopener">Apple Mac User Guide: Accessibility apps</a>, <a href="https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac" target="_blank" rel="noopener">Apple Mac User Guide: Screen and system audio recording</a>, <a href="https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac" target="_blank" rel="noopener">Apple Mac User Guide: Go directly to a specific folder</a>, <a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>. Checked December 16, 2026.</em></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

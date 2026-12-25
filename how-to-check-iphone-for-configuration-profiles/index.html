@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to Check Your iPhone for Configuration Profiles (and Remove the Ones You Don’t Trust) — Impulsblog</title><meta name="description" content="How to check your iPhone for configuration profiles and device management in Settings, spot a suspicious profile or certificate, and remove it safely."><link rel="canonical" href="https://impulsblog.com/how-to-check-iphone-for-configuration-profiles/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>How to Check Your iPhone for Configuration Profiles (and Remove the Ones You Don’t Trust)</h1><p class="post-meta"><time datetime="2026-12-04">December 4, 2026</time></p><div class="content"><p>A configuration profile is a small settings file that can change how your iPhone connects to networks, which certificates it trusts and, in the case of device management, who else can control it. Workplaces and schools use them every day, and most people never have one installed. But scammers have also used them to slip fake apps onto iPhones and route traffic through servers they control. The good news is that checking takes less than a minute, and everything you need is in one place in Settings. This guide shows where to look, how to tell a normal profile from a suspicious one, and how to remove one safely, using Apple&#8217;s own support and deployment documentation.</p>
+
+<p><em>This article contains no affiliate links. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> December 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: Go to Settings &gt; General &gt; VPN &amp; Device Management. If you see only a VPN section, or nothing listed under Configuration Profile or Device Management, no profiles are installed. If there is a profile you don&#8217;t recognize and your phone isn&#8217;t from work or school, tap it, then tap Remove Profile and restart.</strong></p><ul style="margin:0"><li><strong>A profile can change real things:</strong> VPN and Wi-Fi settings, email accounts, trusted certificates and, through device management (MDM), which apps are installed.</li><li><strong>Removing a profile deletes everything it added,</strong> including its settings, apps and data, so check with your employer or school first if the phone is theirs.</li><li><strong>Also check two more places:</strong> Settings &gt; General &gt; About &gt; Certificate Trust Settings, and the very top of Settings for a &#8220;supervised&#8221; message.</li></ul></div>
+
+<h2>What a configuration profile is</h2>
+
+<p>Apple describes configuration profiles as files that &#8220;define settings for using iPhone with corporate or school networks or accounts.&#8221; You might be asked to install one from an email or a webpage; iOS asks for your permission and shows what the profile contains before it installs (<a href="https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios" target="_blank" rel="noopener">Apple iPhone User Guide</a>).</p>
+
+<p>Apple&#8217;s Personal Safety guide adds that profiles, mobile device management (MDM) tools and custom apps are used by organizations &#8220;to manage or supervise devices, and these tools may allow access to data or location information on the device&#8221; (<a href="https://support.apple.com/guide/personal-safety/review-and-delete-configuration-profiles-ips327569a75/web" target="_blank" rel="noopener">Apple Personal Safety User Guide</a>). Profiles work on iPhone, iPad, Mac, Apple TV and Apple Watch.</p>
+
+<p>There are really three kinds of thing you can find on the screen we&#8217;re about to check:</p>
+
+<ul>
+<li><strong>A configuration profile</strong> (Apple&#8217;s deployment guide calls the classic kind a legacy configuration profile, an XML file ending in .mobileconfig). It can add Wi-Fi, VPN, email or certificate settings. It doesn&#8217;t give anyone ongoing control of the phone by itself.</li>
+
+<li><strong>A device management (MDM) enrollment.</strong> This is the powerful one. Once a phone is enrolled, the management service can send commands and more profiles, query the device for information such as its name and battery level, and install and manage apps (<a href="https://support.apple.com/guide/deployment/intro-to-device-management-profiles-depc0aadd3fe/web" target="_blank" rel="noopener">Apple Platform Deployment</a>). A device can have only one enrollment profile at a time.</li>
+
+<li><strong>VPN connections.</strong> The VPN section at the top of the same screen lists VPN configurations. A VPN app you installed yourself normally adds an entry here, and that alone isn&#8217;t a profile or a sign of trouble.</li>
+
+</ul>
+
+<h2>How to check your iPhone for configuration profiles</h2>
+
+<ol>
+<li>Open the <strong>Settings</strong> app.</li>
+
+<li>Tap <strong>General</strong>, then scroll down and tap <strong>VPN &amp; Device Management</strong>.</li>
+
+<li>Look below the VPN entry. Installed profiles appear under a <strong>Configuration Profile</strong> heading, and an MDM enrollment appears under <strong>Device Management</strong> or <strong>Mobile Device Management</strong>.</li>
+
+<li>Tap any entry to see who signed it, what it contains (for example certificates, Wi-Fi or VPN settings, restrictions) and, for MDM, which apps and restrictions it manages.</li>
+
+</ol>
+
+<p>Apple puts it simply: &#8220;If you don&#8217;t see any profiles, then no device management profiles are installed on your device&#8221; (<a href="https://support.apple.com/guide/personal-safety/review-and-delete-configuration-profiles-ips327569a75/web" target="_blank" rel="noopener">Apple Personal Safety User Guide</a>). On older versions of iOS the same menu was called Profiles &amp; Device Management or just Profiles, which is the name you&#8217;ll still see in older guides, such as Cisco Talos&#8217;s 2018 write-up on malicious MDM (<a href="https://blog.talosintelligence.com/ios-mdm-hide-the-app/" target="_blank" rel="noopener">Cisco Talos</a>).</p>
+
+<p>If an MDM entry is there, Talos recommends opening it and checking two sub-menus: <strong>Restrictions</strong>, which shows what the management service has locked down, and <strong>Apps</strong>, which shows which apps it installed on the phone (<a href="https://blog.talosintelligence.com/ios-mdm-hide-the-app/" target="_blank" rel="noopener">Cisco Talos</a>).</p>
+
+<h3>Check whether your iPhone is supervised</h3>
+
+<p>Supervision is a stronger level of control that organizations use on devices they own. Apple says you can spot it by opening Settings and looking just below the Search field, above your Apple Account name. A supervised iPhone shows a line like &#8220;This iPhone is supervised. [Organization name] can monitor your internet traffic and locate this device&#8221; (<a href="https://support.apple.com/guide/deployment/about-apple-device-supervision-dep1d89f0bff/web" target="_blank" rel="noopener">Apple Platform Deployment</a>). If you bought your iPhone new for yourself and you see this, find out which organization it names.</p>
+
+<h3>Check Certificate Trust Settings</h3>
+
+<p>Profiles can carry certificates. When you install a profile from an email or a website, iOS doesn&#8217;t automatically trust its root certificate for secure (SSL/TLS) connections; you have to turn that on by hand in <strong>Settings &gt; General &gt; About &gt; Certificate Trust Settings</strong> (<a href="https://support.apple.com/en-us/102390" target="_blank" rel="noopener">Apple Support</a>). Go there and look under &#8220;Enable full trust for root certificates.&#8221; Apple notes that if this option doesn&#8217;t appear, you haven&#8217;t installed any additional certificates. If a certificate you don&#8217;t recognize has full trust switched on, that is worth acting on, because a trusted root certificate can let whoever controls it inspect encrypted traffic, which is exactly the kind of threat NIST describes below.</p>
+
+<h2>Normal profile or a warning sign?</h2>
+
+<p>Plenty of profiles are harmless. Common legitimate ones include:</p>
+
+<ul>
+<li>A work or school profile or MDM enrollment on a phone your employer or school gave you, or one you enrolled for email and Wi-Fi access.</li>
+
+<li>A Wi-Fi or VPN profile from your employer, university or a trusted network administrator.</li>
+
+<li>A profile you installed yourself for a specific reason you remember, such as an Apple beta profile or a parental-control tool you chose.</li>
+
+</ul>
+
+<p>Treat a profile as suspicious if any of these is true:</p>
+
+<ul>
+<li>You don&#8217;t remember installing it, and the phone isn&#8217;t from work or school.</li>
+
+<li>It was installed because a stranger, a &#8220;support agent,&#8221; a romance or investment contact, or a website told you to, especially to get an app that isn&#8217;t in the App Store.</li>
+
+<li>It contains a VPN, a proxy or a certificate you didn&#8217;t ask for.</li>
+
+<li>It&#8217;s an MDM enrollment from an organization you&#8217;ve never worked for.</li>
+
+</ul>
+
+<p>These aren&#8217;t theoretical. NIST&#8217;s Mobile Threat Catalogue lists malicious configuration profiles as a known threat: they &#8220;may contain unwanted CA certificates or VPN settings to route the device&#8217;s network traffic through an adversary&#8217;s system,&#8221; and a device &#8220;could also potentially be enrolled into a malicious Mobile Device Management (MDM) system&#8221; (<a href="https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-7.html" target="_blank" rel="noopener">NIST Mobile Threat Catalogue STA-7</a>). Cisco Talos documented attackers who got victims to enroll iPhones in their MDM, then pushed fake versions of WhatsApp, Telegram, Imo and Safari. They used an age-rating restriction to make the real WhatsApp and Telegram disappear from the home screen, so victims could only open the fake ones. Talos stressed that no software flaw was involved; the attackers simply abused a legitimate management feature after the user accepted the install prompts (<a href="https://blog.talosintelligence.com/ios-mdm-hide-the-app/" target="_blank" rel="noopener">Cisco Talos</a>).</p>
+
+<h2>How to remove a configuration profile</h2>
+
+<p>Before you start: &#8220;If your device belongs to a school or business, check with your system administrator before deleting any apps or profiles&#8221; (<a href="https://support.apple.com/guide/personal-safety/review-and-delete-configuration-profiles-ips327569a75/web" target="_blank" rel="noopener">Apple Personal Safety User Guide</a>). Removing a profile deletes everything it set up. For example, if it gave you access to a school VPN, that VPN will stop working.</p>
+
+<ol>
+<li>Go to <strong>Settings &gt; General &gt; VPN &amp; Device Management</strong>.</li>
+
+<li>Tap the profile you want to remove.</li>
+
+<li>Tap <strong>Remove Profile</strong> (some versions say Delete Profile). For an MDM enrollment, the button is <strong>Remove Management</strong>.</li>
+
+<li>Enter your passcode if asked, confirm, then restart your iPhone.</li>
+
+</ol>
+
+<p>Apple&#8217;s iPhone guide warns that &#8220;if you delete a profile, all of the settings, apps, and data associated with the profile are also deleted&#8221; (<a href="https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios" target="_blank" rel="noopener">Apple iPhone User Guide</a>). Removing management also removes the settings and certificates the MDM provided (<a href="https://support.apple.com/guide/iphone/reset-iphone-settings-iphea1c2fe48/ios" target="_blank" rel="noopener">Apple iPhone User Guide: reset settings</a>). On the deployment side, Apple explains that removing an enrollment profile removes all configurations, settings and managed apps based on it (<a href="https://support.apple.com/guide/deployment/intro-to-device-management-profiles-depc0aadd3fe/web" target="_blank" rel="noopener">Apple Platform Deployment</a>).</p>
+
+<h3>If there&#8217;s no Remove button</h3>
+
+<p>How a profile can be removed depends on how it was installed. According to Apple&#8217;s deployment guide, a management service can remove the profiles it installed, and you can remove them by unenrolling. On a supervised device, a profile with a removal password needs that password. Phones that an organization enrolled automatically can be set so that only the organization can remove management. Apple also notes that if you know the passcode, you can remove manually installed profiles from an iPhone that isn&#8217;t supervised, and that erasing the device removes all profiles (<a href="https://support.apple.com/guide/deployment/intro-to-device-management-profiles-depc0aadd3fe/web" target="_blank" rel="noopener">Apple Platform Deployment</a>).</p>
+
+<p>So if you can&#8217;t remove a profile on a phone you own outright, contact the organization named in it. If that organization is a scammer or one you don&#8217;t recognize, back up your photos and important data, then erase the iPhone with <strong>Settings &gt; General &gt; Transfer or Reset iPhone &gt; Erase All Content and Settings</strong> and set it up again (<a href="https://support.apple.com/guide/iphone/reset-iphone-settings-iphea1c2fe48/ios" target="_blank" rel="noopener">Apple iPhone User Guide: reset settings</a>). Note that the lighter &#8220;Reset Network Settings&#8221; option does <em>not</em> remove VPN settings that came from a profile or MDM; Apple says those have to be removed from VPN &amp; Device Management.</p>
+
+<h2>What to do after removing a suspicious profile</h2>
+
+<ul>
+<li>Delete any apps the profile or MDM installed, and reinstall the real versions only from the App Store.</li>
+
+<li>Change the passwords for your Apple Account, email and banking from a device you trust, and turn on two-factor authentication where you can.</li>
+
+<li>Check Certificate Trust Settings again to make sure no unknown root certificates are still trusted.</li>
+
+<li>If you shared bank or card details, or sent money, contact your bank straight away.</li>
+
+<li>Stop talking to whoever asked you to install it. Real support staff, banks and investment platforms don&#8217;t need you to install a profile on a personal iPhone.</li>
+
+</ul>
+
+<h2>How to stop it happening again</h2>
+
+<p>The simplest protection is the install prompt itself: iOS won&#8217;t add a profile without your permission, so never approve one unless you know exactly who it&#8217;s from and why you need it. People at higher risk of targeted attacks can turn on Lockdown Mode (Settings &gt; Privacy &amp; Security &gt; Lockdown Mode). Apple says that while it is on, configuration profiles can&#8217;t be installed and the device can&#8217;t be enrolled in MDM or supervision, a restriction meant to stop attackers installing malicious profiles. A phone already enrolled in MDM before you turn it on stays managed (<a href="https://support.apple.com/en-us/105120" target="_blank" rel="noopener">Apple Support: About Lockdown Mode</a>).</p>
+
+<p>It&#8217;s also worth running the same kind of check on your other devices. On a Mac, Apple&#8217;s guide points to System Settings &gt; General &gt; Device Management; our guide to <a href="/how-to-check-mac-login-items-and-extensions/">checking Mac login items and extensions</a> covers the other places unwanted software hides. If a scammer has also had remote access to your computer, see <a href="/how-to-check-if-someone-is-remotely-accessing-your-computer/">how to check if someone is remotely accessing your computer</a>. And if a legitimate VPN profile is the problem, for example a VPN app that won&#8217;t connect after an update, our <a href="/vpn-not-working-iphone/">iPhone VPN troubleshooting guide</a> walks through deleting and re-adding its configuration.</p>
+
+<h2>FAQ</h2>
+
+<p><strong>Where do I find configuration profiles on my iPhone?</strong><br>Go to Settings &gt; General &gt; VPN &amp; Device Management. Installed profiles are listed under Configuration Profile, and any management enrollment appears under Device Management. On older iOS versions the menu was called Profiles &amp; Device Management or Profiles.</p>
+
+<p><strong>What does it mean if I don&#8217;t see VPN &amp; Device Management profiles?</strong><br>If the screen shows only a VPN section, or nothing under Configuration Profile or Device Management, Apple says no device management profiles are installed on your device.</p>
+
+<p><strong>Can a configuration profile spy on my iPhone?</strong><br>A profile can install certificates and VPN or proxy settings that route your traffic through someone else&#8217;s server, and an MDM enrollment lets the managing organization install apps and query device information. That&#8217;s why NIST lists malicious profiles as a mobile threat. Remove any you don&#8217;t recognize.</p>
+
+<p><strong>Will removing a profile delete my data?</strong><br>It deletes the settings, apps and data that came with that profile, such as a work email account or a school VPN. Your own photos and apps from the App Store are not touched.</p>
+
+<p><strong>Why can&#8217;t I remove a profile from my iPhone?</strong><br>Phones owned and supervised by an organization can be set so only the organization can remove management, and some profiles need a removal password. Contact the organization named in the profile. If it&#8217;s a scammer, back up and erase the iPhone.</p>
+
+<p><strong>Does Reset Network Settings remove configuration profiles?</strong><br>No. Apple says Reset Network Settings doesn&#8217;t remove VPN settings installed by a configuration profile or MDM. Remove the profile or management in VPN &amp; Device Management instead.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do I find configuration profiles on my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Go to Settings > General > VPN & Device Management. Installed profiles are listed under Configuration Profile, and any management enrollment appears under Device Management. On older iOS versions the menu was called Profiles & Device Management or Profiles."}}, {"@type": "Question", "name": "What does it mean if I don't see VPN & Device Management profiles?", "acceptedAnswer": {"@type": "Answer", "text": "If the screen shows only a VPN section, or nothing under Configuration Profile or Device Management, Apple says no device management profiles are installed on your device."}}, {"@type": "Question", "name": "Can a configuration profile spy on my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "A profile can install certificates and VPN or proxy settings that route your traffic through someone else's server, and an MDM enrollment lets the managing organization install apps and query device information. That's why NIST lists malicious profiles as a mobile threat. Remove any you don't recognize."}}, {"@type": "Question", "name": "Will removing a profile delete my data?", "acceptedAnswer": {"@type": "Answer", "text": "It deletes the settings, apps and data that came with that profile, such as a work email account or a school VPN. Your own photos and apps from the App Store are not touched."}}, {"@type": "Question", "name": "Why can't I remove a profile from my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Phones owned and supervised by an organization can be set so only the organization can remove management, and some profiles need a removal password. Contact the organization named in the profile. If it's a scammer, back up and erase the iPhone."}}, {"@type": "Question", "name": "Does Reset Network Settings remove configuration profiles?", "acceptedAnswer": {"@type": "Answer", "text": "No. Apple says Reset Network Settings doesn't remove VPN settings installed by a configuration profile or MDM. Remove the profile or management in VPN & Device Management instead."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/fake-iphone-configuration-profile-investment-app-scam/">Fake iPhone investment app scam: the profile and trust prompts</a> · <a href="/how-to-turn-on-stolen-device-protection-iphone/">How to turn on Stolen Device Protection on iPhone</a> · <a href="/how-to-turn-on-lockdown-mode-iphone/">How to turn on Lockdown Mode on iPhone</a> · <a href="/how-to-check-android-device-admin-apps/">How to check Android for device admin apps</a> · <a href="/how-to-find-unknown-airtag-tracking-you/">How to find an unknown AirTag tracking you</a> · <a href="/how-to-check-mac-login-items-and-extensions/">How to check login items and extensions on Mac</a> · <a href="/how-to-check-if-someone-is-remotely-accessing-your-computer/">How to check if someone is remotely accessing your computer</a> · <a href="/vpn-not-working-iphone/">VPN not working on iPhone?</a> · <a href="/how-to-turn-off-icloud-private-relay/">How to turn off iCloud Private Relay</a> · <a href="/how-to-turn-off-ad-tracking-android-iphone/">How to turn off ad tracking on iPhone and Android</a></p>
+
+<p><em>Sources: <a href="https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios" target="_blank" rel="noopener">Apple iPhone User Guide: Install or remove configuration profiles</a>, <a href="https://support.apple.com/guide/personal-safety/review-and-delete-configuration-profiles-ips327569a75/web" target="_blank" rel="noopener">Apple Personal Safety User Guide: Review and delete configuration profiles (Oct 2025)</a>, <a href="https://support.apple.com/guide/iphone/reset-iphone-settings-iphea1c2fe48/ios" target="_blank" rel="noopener">Apple iPhone User Guide: Reset iPhone settings</a>, <a href="https://support.apple.com/en-us/102390" target="_blank" rel="noopener">Apple Support: Trust manually installed certificate profiles (Mar 26, 2025)</a>, <a href="https://support.apple.com/guide/deployment/intro-to-device-management-profiles-depc0aadd3fe/web" target="_blank" rel="noopener">Apple Platform Deployment: Intro to device management profiles</a>, <a href="https://support.apple.com/guide/deployment/about-apple-device-supervision-dep1d89f0bff/web" target="_blank" rel="noopener">Apple Platform Deployment: About Apple device supervision</a>, <a href="https://support.apple.com/en-us/105120" target="_blank" rel="noopener">Apple Support: About Lockdown Mode (Sep 14, 2026)</a>, <a href="https://blog.talosintelligence.com/ios-mdm-hide-the-app/" target="_blank" rel="noopener">Cisco Talos: Malicious MDM: Let&#8217;s Hide This App (Sep 5, 2018)</a>, <a href="https://pages.nist.gov/mobile-threat-catalogue/stack-threats/STA-7.html" target="_blank" rel="noopener">NIST Mobile Threat Catalogue STA-7</a>. Checked December 4, 2026.</em></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

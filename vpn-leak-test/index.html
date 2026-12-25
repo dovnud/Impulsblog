@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to Check If Your VPN Is Leaking: DNS, IP, IPv6 and WebRTC Tests — Impulsblog</title><meta name="description" content="A VPN that is connected is not always a VPN that is protecting you. A leak means some of your traffic or identifying information is still travelling outside the encrypted tunnel, which defeats the main reason most people install one. The good news is that checking takes about five minutes and costs "><link rel="canonical" href="https://impulsblog.com/vpn-leak-test/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>How to Check If Your VPN Is Leaking: DNS, IP, IPv6 and WebRTC Tests</h1><p class="post-meta"><time datetime="2026-11-02">November 2, 2026</time></p><div class="content"><p>A VPN that is connected is not always a VPN that is protecting you. A leak means some of your traffic or identifying information is still travelling outside the encrypted tunnel, which defeats the main reason most people install one. The good news is that checking takes about five minutes and costs nothing. This guide shows the process I would follow, explains what each result means, and links to the free tools and standards behind it. I am describing a method here, not reporting lab results for any particular VPN.</p>
+
+<p><em>See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> November 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: five free minutes tells you if your VPN leaks</strong></p><ul style="margin:0"><li>Record your real IP with the VPN off, then compare IP, DNS, IPv6 and WebRTC results with it on.</li><li>If your ISP or real IP shows up, turn on the app&#8217;s DNS/IPv6 leak protection or kill switch and retest.</li><li>Still leaking after the fixes? Contact support or switch providers within the refund window.</li></ul></div>
+
+<h2>The four leaks worth checking</h2>
+
+<ul>
+<li><strong>IP leak:</strong> websites still see your real public IP address instead of the VPN server&#8217;s.</li>
+
+<li><strong>DNS leak:</strong> your device asks your ISP&#8217;s DNS servers (or another resolver outside the VPN) which sites you want to visit, even though the web traffic itself is tunnelled.</li>
+
+<li><strong>IPv6 leak:</strong> the VPN only handles IPv4, so any IPv6 traffic bypasses it.</li>
+
+<li><strong>WebRTC leak:</strong> a browser feature used for video calls can reveal network addresses to the sites you visit. The mechanism is described in <a href="https://www.rfc-editor.org/rfc/rfc8828.html" target="_blank" rel="noopener">RFC 8828</a>, the IETF document on WebRTC IP address handling.</li>
+</ul>
+
+<h2>Step 1: record your baseline with the VPN off</h2>
+
+<p>Before you connect, open a leak-test page and note your real public IP address and your ISP name. You need this to know what a leak looks like. Three free tools I would use are <a href="https://www.dnsleaktest.com/" target="_blank" rel="noopener">DNSLeakTest</a>, <a href="https://mullvad.net/en/check" target="_blank" rel="noopener">Mullvad&#8217;s connection check</a> and <a href="https://browserleaks.com/ip" target="_blank" rel="noopener">BrowserLeaks</a>. All of them see your IP address by definition, so they are third parties and you are trusting them with that. Mullvad&#8217;s checker is run by a VPN vendor, which is worth knowing when you read the results.</p>
+
+<h2>Step 2: connect and compare the IP address</h2>
+
+<p>Connect to a server in a country you can recognise, reload the same page and compare. You should see a different IP address, and the location and ISP should match the VPN server rather than your home. If your real IP address or ISP still appears, you have a basic IP leak. Stop here and check that the app is actually connected, not stuck reconnecting.</p>
+
+<h2>Step 3: run a DNS leak test</h2>
+
+<p>Run the extended test on a DNS leak page while connected. Look at the resolvers it lists. If you see your own ISP&#8217;s name, your DNS requests are escaping. If you see your VPN provider, or a public resolver that the VPN says it uses, that is expected behaviour. <a href="https://www.comparitech.com/privacy-security-tools/dns-leak-test/" target="_blank" rel="noopener">Comparitech&#8217;s DNS leak test</a> includes a plain-English explanation of how to read the output.</p>
+
+<p>A common source of false alarms: if your VPN lets you pick a custom DNS provider such as a public resolver, that provider will show up in the results. That is not a leak, because you chose it. It is only a leak if it is something you did not expect.</p>
+
+<h2>Step 4: check IPv6</h2>
+
+<p>Look at the IPv6 section of the <a href="https://browserleaks.com/ip" target="_blank" rel="noopener">BrowserLeaks IP page</a> while connected. If it reports an IPv6 address that belongs to your ISP, that traffic is bypassing the tunnel. If it says you have no IPv6, you are fine on this point. Some VPNs tunnel IPv6 properly, some block it, and some ignore it, so this is the check that most often surprises people.</p>
+
+<h2>Step 5: check WebRTC</h2>
+
+<p>Use the <a href="https://browserleaks.com/webrtc" target="_blank" rel="noopener">BrowserLeaks WebRTC page</a> or the <a href="https://www.expressvpn.com/webrtc-leak-test" target="_blank" rel="noopener">ExpressVPN WebRTC test</a> (a vendor tool, again worth remembering) while connected. A public IP address that matches your real one is a leak. A local address starting with 192.168 or 10. is a private network address and, on its own, is not a problem. Firefox users can adjust WebRTC behaviour in browser settings, and Chrome users can try Google&#8217;s own <a href="https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia" target="_blank" rel="noopener">WebRTC Network Limiter extension</a>. Many VPN apps and browser extensions also offer their own WebRTC protection.</p>
+
+<h2>How to read your results</h2>
+
+<figure><table><thead><tr><th>What you see</th><th>Likely meaning</th><th>What to do</th></tr></thead><tbody><tr><td>Real IP shown with VPN on</td><td>Basic IP leak or VPN not connected</td><td>Reconnect, update the app, try another protocol or server</td></tr><tr><td>ISP shown in DNS test</td><td>DNS leak</td><td>Turn on the VPN&#8217;s DNS leak protection or set DNS inside the app</td></tr><tr><td>ISP IPv6 address shown</td><td>IPv6 leak</td><td>Enable the VPN&#8217;s IPv6 protection, or disable IPv6 on your device</td></tr><tr><td>Real public IP in WebRTC test</td><td>WebRTC leak</td><td>Restrict WebRTC in the browser or use the VPN&#8217;s browser protection</td></tr><tr><td>Private 192.168.x.x or 10.x.x.x address only</td><td>Normal local address</td><td>Nothing, this is not a leak</td></tr></tbody></table></figure>
+
+<h2>Fixes that usually work</h2>
+
+<ol>
+<li>Update the VPN app. Leak protections are often added or fixed in newer versions.</li>
+
+<li>Turn on the kill switch, which blocks traffic if the tunnel drops. Providers name and place it differently, so check your app&#8217;s settings.</li>
+
+<li>Switch protocol. If a leak only happens on one protocol, move to another such as WireGuard-based or OpenVPN options if your app offers them.</li>
+
+<li>Disable IPv6 at the OS level if your VPN does not handle it.</li>
+
+<li>Restrict WebRTC in the browser, then retest.</li>
+
+<li>If nothing works after retesting twice, contact support with screenshots, or consider another provider.</li>
+</ol>
+
+<p>NordVPN and Proton VPN both describe DNS leak protection in their own documentation. NordVPN, for example, states that its NordWhisper protocol prevents DNS requests from leaving the tunnel (<a href="https://nordvpn.com/blog/nordwhisper-protocol/" target="_blank" rel="noopener">NordVPN blog</a>). That is a vendor claim, which is why running the test yourself still matters. My <a href="/nordvpn-review/">NordVPN review</a> and <a href="/protonvpn-review/">Proton VPN review</a> cover the rest of each service, and the <a href="/nordvpn-vs-protonvpn/">head-to-head comparison</a> shows how they stack up. To shortlist other options, start with the <a href="/best-vpn/">best VPN guide</a>.</p>
+
+<h2>What a clean result does not prove</h2>
+
+<p>A passing leak test shows that, at that moment, those four channels were not exposing you. It does not make you anonymous. Browser fingerprinting, logged-in accounts, cookies and a VPN provider that keeps logs are all outside what these tests measure. Run the test again after major OS or browser updates, when you switch networks, and when you change servers or protocols.</p>
+
+<p>Disclosure: this article contains no affiliate links at the time of writing. If that changes, links will be marked.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How often should I run a VPN leak test?</h3>
+
+<p>Run one right after installing the VPN, then again after big OS or browser updates, when you change protocol, and whenever the connection behaves oddly. It takes about five minutes.</p>
+
+<h3>Is a leak test site safe to use?</h3>
+
+<p>Leak test sites necessarily see your public IP address, so you are trusting them with that. Stick to well-known tools, and remember that some are run by VPN vendors who may have an interest in what they show.</p>
+
+<h3>Does seeing a 192.168 address in a WebRTC test mean I am leaking?</h3>
+
+<p>No. Addresses starting with 192.168 or 10. are private local-network addresses. A leak is when your real public IP address appears.</p>
+
+<h3>Should I turn off IPv6 to stop leaks?</h3>
+
+<p>If your VPN does not tunnel or block IPv6 traffic, disabling IPv6 on your device is a reasonable fix. If the VPN handles IPv6 properly you do not need to.</p>
+
+<h3>Does a kill switch stop all leaks?</h3>
+
+<p>It protects against traffic leaking when the VPN connection drops. It does not fix DNS, IPv6 or WebRTC leaks that happen while the VPN is connected, so you still need to test those.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How often should I run a VPN leak test?", "acceptedAnswer": {"@type": "Answer", "text": "Run one right after installing the VPN, then again after big OS or browser updates, when you change protocol, and whenever the connection behaves oddly. It takes about five minutes."}}, {"@type": "Question", "name": "Is a leak test site safe to use?", "acceptedAnswer": {"@type": "Answer", "text": "Leak test sites necessarily see your public IP address, so you are trusting them with that. Stick to well-known tools, and remember that some are run by VPN vendors who may have an interest in what they show."}}, {"@type": "Question", "name": "Does seeing a 192.168 address in a WebRTC test mean I am leaking?", "acceptedAnswer": {"@type": "Answer", "text": "No. Addresses starting with 192.168 or 10. are private local-network addresses. A leak is when your real public IP address appears."}}, {"@type": "Question", "name": "Should I turn off IPv6 to stop leaks?", "acceptedAnswer": {"@type": "Answer", "text": "If your VPN does not tunnel or block IPv6 traffic, disabling IPv6 on your device is a reasonable fix. If the VPN handles IPv6 properly you do not need to."}}, {"@type": "Question", "name": "Does a kill switch stop all leaks?", "acceptedAnswer": {"@type": "Answer", "text": "It protects against traffic leaking when the VPN connection drops. It does not fix DNS, IPv6 or WebRTC leaks that happen while the VPN is connected, so you still need to test those."}}]}</script>
+
+<p><strong>Related:</strong> Try Impulsblog’s browser <a href="/what-is-my-ip/">public IP and WebRTC check</a> for a first pass, then follow the DNS and IPv6 steps above. A complete leak test still needs those other checks. To check that your VPN blocks traffic when the connection drops, see <a href="/vpn-kill-switch-not-working/">how to test and fix a VPN kill switch</a>.</p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>

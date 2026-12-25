@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hidden Bar Not Working on macOS 27? How to Get It Hiding Icons Again — Impulsblog</title><meta name="description" content="Hidden Bar not working on macOS 27? The App Store build is sandboxed and cannot hide icons there. How to switch to the direct GitHub or Homebrew build, import settings, allow Accessibility, and use the pause switch for Focus, Now Playing and iStat Menus."><link rel="canonical" href="https://impulsblog.com/hidden-bar-not-working-macos-27/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- Google tag (gtag.js) — ID copied from the live impulsblog.com homepage --><script async src="https://www.googletagmanager.com/gtag/js?id=G-MJB1MYT1PE"></script><script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-MJB1MYT1PE');
+    </script><!-- Google AdSense loader — client copied from the live impulsblog.com homepage --><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1450356163101033" crossorigin="anonymous"></script><style>:root{--ink:#17233b;--muted:#5a6a86;--accent:#1e3a8a;--accent-soft:#f5f7ff;--line:#dde3ee;--bg:#fff}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-size:1.0625rem;line-height:1.65}.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}.site-header{border-bottom:1px solid var(--line);padding:1rem 0}.header-inner{flex-wrap:wrap;align-items:baseline;gap:.5rem 1.5rem;display:flex}.brand{letter-spacing:-.02em;color:var(--accent);font-size:1.5rem;font-weight:800;text-decoration:none}.site-nav{flex-wrap:wrap;gap:.25rem 1rem;font-size:.95rem;display:flex}.site-nav a{color:var(--ink);text-decoration:none}.site-nav a:hover{color:var(--accent);text-decoration:underline}main{padding-top:2rem;padding-bottom:3rem}h1{letter-spacing:-.015em;margin:0 0 .75rem;font-size:2rem;line-height:1.25}.post-meta{color:var(--muted);margin:0 0 1.5rem;font-size:.95rem}.featured{border-radius:8px;width:100%;height:auto;margin:0 0 1.5rem}.content h2{margin:2.25rem 0 .75rem;font-size:1.45rem;line-height:1.3}.content h3{margin:1.75rem 0 .5rem;font-size:1.2rem}.content p{margin:0 0 1.1rem}.content a{color:var(--accent)}.content ul,.content ol{margin:0 0 1.1rem;padding-left:1.4rem}.content li{margin-bottom:.35rem}.content img{max-width:100%;height:auto}.content figure{margin:1.5rem 0;overflow-x:auto}.content table{border-collapse:collapse;width:100%;font-size:.98rem}.content th,.content td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:.5rem .65rem}.content th{background:var(--accent-soft)}.content code{background:var(--accent-soft);border-radius:4px;padding:.1em .3em;font-size:.92em}.content input[type=text],.content input[type=number],.content input[type=email],.content select,.content textarea{font:inherit;border:1px solid var(--line);border-radius:6px;max-width:100%;padding:.45rem .6rem}.content button,.content input[type=button],.content input[type=submit]{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;border-radius:6px;padding:.45rem 1rem}.ib-cols{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem;margin:1.25rem 0;display:grid}.ib-col h3{margin-top:0}.post-list{margin:0;padding:0;list-style:none}.post-list li{border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;display:flex}.post-list a{color:var(--ink);font-weight:600;text-decoration:none}.post-list a:hover{color:var(--accent);text-decoration:underline}.post-list time{color:var(--muted);white-space:nowrap;font-size:.9rem}.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:2rem 0 2.5rem;font-size:.95rem}.footer-brand{color:var(--accent);margin:0 0 .25rem;font-size:1.1rem;font-weight:800}.footer-nav{flex-wrap:wrap;gap:.25rem 1rem;margin:1rem 0;display:flex}.footer-nav a{color:var(--ink);text-decoration:none}.footer-nav a:hover{color:var(--accent);text-decoration:underline}.footer-fine{margin:0}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/">Impulsblog</a><nav class="site-nav" aria-label="Main"><a href="/best-vpn/">Best VPN</a><a href="/best-antivirus/">Best Antivirus</a><a href="/best-password-managers/">Password Managers</a><a href="/password-generator/">Password Generator</a><a href="/what-is-my-ip/">What Is My IP?</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header><main class="wrap"><article><h1>Hidden Bar Not Working on macOS 27? How to Get It Hiding Icons Again</h1><p class="post-meta"><time datetime="2026-12-14">December 14, 2026</time></p><div class="content"><p>If Hidden Bar stopped hiding your menu bar icons after you updated to macOS 27, the most likely cause is the version you have installed, not a broken setting. The Mac App Store build of Hidden Bar is sandboxed, and on macOS 27 it cannot hide icons. The free direct build from the project&#8217;s GitHub releases, or the Homebrew cask <em>hiddenbar</em>, can. If you already run the direct build and it still does not hide icons, check the Accessibility permission, where the app is installed and where your icons sit relative to the arrow. Everything below comes from Hidden Bar&#8217;s README, manual, architecture notes, macOS 27 known-limits page and release notes, its Mac App Store listing, Homebrew and Apple&#8217;s documentation.</p>
+
+<p><em>This article contains no affiliate links. We checked the sources linked in each section and haven&#8217;t added hands-on testing claims. See our <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/how-we-review/">how we review</a>.</em> <strong>Updated:</strong> December 2026</p>
+
+<div class="ib-bottom-line" style="border:2px solid #1e3a8a;border-radius:8px;padding:16px 20px;margin:20px 0;background:#f5f7ff"><p style="margin:0 0 8px"><strong>Bottom line: on macOS 27, the App Store version of Hidden Bar cannot hide menu bar icons. Switch to the free direct build from GitHub or Homebrew, remove the App Store copy first, and import your settings when the new version offers to.</strong></p><ul style="margin:0;padding-left:20px"><li><strong>Why it happens:</strong> the App Store build runs in a sandbox that blocks the method macOS 27 needs. The direct build is not sandboxed and hides icons natively on macOS 27.</li><li><strong>Switch:</strong> quit the App Store version and move <em>/Applications/Hidden Bar.app</em> to the Trash, install the direct build (<em>brew install &#8211;cask hiddenbar</em> or the GitHub release), then choose Import your settings on first launch.</li><li><strong>If the direct build still won&#8217;t hide:</strong> allow it in System Settings &gt; Privacy &amp; Security &gt; Accessibility (without it, the bar stays expanded), run it from /Applications, and Command-drag the icons you want hidden to the left of the arrow.</li><li><strong>Some icons stay hidden anyway:</strong> macOS 27 hides Focus, Now Playing and similar system items, and apps that run from outside /Applications (such as iStat Menus), whenever an app hides icons. Settings &gt; Advanced has a pause switch for these.</li></ul></div>
+
+<h2>Why Hidden Bar stopped hiding icons on macOS 27</h2>
+
+<p>Hidden Bar comes in two builds that look the same but work differently. The project&#8217;s architecture notes explain that the menu bar changes in macOS 27 broke the older hiding method, which hid icons by widening a separator so everything to its left slid off-screen. The direct build hides natively on macOS 27, using an engine that reads the sections over Accessibility. The App Store build cannot do that, because &#8220;the sandbox blocks those reads,&#8221; and it keeps the old method, which does not hide on macOS 27 (<a href="https://github.com/consolelabs/hidden/blob/develop/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Hidden Bar architecture notes</a>).</p>
+
+<p>The project says this plainly in its own documentation and on the App Store:</p>
+
+<ul>
+<li>The README: &#8220;The App Store build is sandboxed and cannot hide icons on macOS 27. On macOS 27, use the GitHub or Homebrew build below&#8221; (<a href="https://github.com/consolelabs/hidden#readme" target="_blank" rel="noopener">Hidden Bar README</a>).</li>
+
+<li>The Mac App Store listing: &#8220;On macOS 27 this App Store version cannot hide icons, because the App Store sandbox blocks it.&#8221; It also says that on macOS 13 to macOS 26, the App Store version &#8220;works as described&#8221; (<a href="https://apps.apple.com/us/app/hidden-bar/id1452453066?mt=12" target="_blank" rel="noopener">Hidden Bar on the Mac App Store</a>).</li>
+
+<li>The manual: &#8220;The App Store version cannot hide icons on macOS 27; the direct build can&#8221; (<a href="https://github.com/consolelabs/hidden/blob/develop/docs/MANUAL.md" target="_blank" rel="noopener">Hidden Bar manual</a>).</li>
+
+</ul>
+
+<p>The newest App Store version listed is 1.13.1 (November 21), and its release notes still say the App Store version cannot hide icons on macOS 27 because of the sandbox limit. The newest direct release is v1.13.4, published November 23, 2026, and Homebrew lists cask <em>hiddenbar</em> at 1.13.4 (<a href="https://github.com/consolelabs/hidden/releases" target="_blank" rel="noopener">Hidden Bar releases</a>, <a href="https://formulae.brew.sh/cask/hiddenbar" target="_blank" rel="noopener">Homebrew: hiddenbar</a>). So updating the App Store copy will not bring hiding back on macOS 27, based on what the listing shows.</p>
+
+<p>Apple lists macOS 27 Golden Gate (latest 27.3) as the newest macOS (<a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple: which macOS is installed</a>). If you are not sure which version your Mac runs, choose Apple menu &gt; About This Mac.</p>
+
+<h2>Step 1: Check which Hidden Bar you have</h2>
+
+<p>Before changing anything, check whether the app itself reports a problem:</p>
+
+<ul>
+<li><strong>Open Hidden Bar&#8217;s Settings window.</strong> The manual says a status card at the top of General &#8220;says whether Hidden Bar is working, and if not, what to do (grant Accessibility, move to Applications, or that the App Store build cannot hide on macOS 27).&#8221;</li>
+
+<li><strong>Look at the preview.</strong> The manual says the &#8220;Your menu bar&#8221; preview draws the edge the running engine uses: the arrow on the macOS 27 direct build, the &#8220;|&#8221; separator otherwise.</li>
+
+<li><strong>Check where it came from.</strong> If you installed it from the Mac App Store, it is the sandboxed build. If you installed it from GitHub or Homebrew, it is the direct build.</li>
+
+</ul>
+
+<p>If the status card says the App Store build cannot hide on macOS 27, go to Step 2. If you already use the direct build, skip to the checks further down.</p>
+
+<h2>Step 2: Switch from the App Store version to the direct build</h2>
+
+<p>The manual gives these steps for switching (<a href="https://github.com/consolelabs/hidden/blob/develop/docs/MANUAL.md" target="_blank" rel="noopener">Hidden Bar manual</a>):</p>
+
+<ol>
+<li><strong>Quit the App Store version and move <em>/Applications/Hidden Bar.app</em> to the Trash.</strong> Homebrew will not install while the App Store copy is there, and the manual says only the copy in /Applications can hide icons on macOS 27.</li>
+
+<li><strong>Install the direct build.</strong> Run <em>brew install &#8211;cask hiddenbar</em>, or download it from <a href="https://github.com/consolelabs/hidden/releases/latest" target="_blank" rel="noopener">GitHub Releases</a> and drag it into Applications.</li>
+
+<li><strong>Open it.</strong> On first launch it may offer, once each: &#8220;Quit and Switch&#8221; if the App Store version is still running; &#8220;Import your settings&#8221;; &#8220;Move the App Store copy to the Trash,&#8221; if it is still installed; and &#8220;Move to Applications,&#8221; if it runs from Downloads or a temporary folder.</li>
+
+</ol>
+
+<p>The README names the same official sources: Console Labs publishes Hidden Bar only through GitHub Releases, the Homebrew cask <em>hiddenbar</em> and the Mac App Store, and says any other site offering Hidden Bar (for example <em>hiddenbar.app</em>) is not run by Console Labs. It also says the direct build is notarized before it is distributed outside the App Store. If macOS asks before opening a downloaded app, Apple explains what that prompt means and how to allow an app you trust (<a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac" target="_blank" rel="noopener">Apple: open a Mac app from an unknown developer</a>).</p>
+
+<h3>Keep your settings when you switch</h3>
+
+<p>You should not have to set up Hidden Bar again. The manual says the App Store version keeps its settings in its own container, and the direct build&#8217;s Import option copies every Hidden Bar setting, including &#8220;Open Hidden Bar at login,&#8221; which then opens the new copy. Choosing &#8220;Not now&#8221; starts with default settings but keeps &#8220;Open Hidden Bar at login&#8221; as it was.</p>
+
+<p>If you miss the offer, you can still recover your settings later. The manual says the first time the direct build can read the App Store settings, it saves the importable ones to <em>~/Library/Application Support/Hidden Bar/AppStoreSettingsBackup.plist</em>. <strong>Settings &gt; Advanced &gt; Restore settings from the App Store version</strong> copies them back at any time, after you confirm. That row shows only while the App Store settings or the backup can be read. The manual also says a log line beginning &#8220;AppStoreMigration: import offer skipped:&#8221; explains why the first-launch offer did not appear.</p>
+
+<h2>Step 3: Allow Accessibility for the direct build</h2>
+
+<p>On macOS 27, the direct build needs Accessibility permission to see where your icons are. The manual says that without it, &#8220;the bar stays expanded.&#8221; The release notes for v1.11.1, the first direct release that hid icons on macOS 27, say the same (<a href="https://github.com/consolelabs/hidden/releases/tag/v1.11.1" target="_blank" rel="noopener">Hidden Bar v1.11.1 release notes</a>).</p>
+
+<ol>
+<li>Choose Apple menu &gt; System Settings, click Privacy &amp; Security in the sidebar, then click Accessibility.</li>
+
+<li>Turn on Hidden Bar. If it is not in the list, click the add button at the bottom of the list, choose Hidden Bar from Applications, then click Open.</li>
+
+</ol>
+
+<p>Apple says an app with Accessibility access can control your Mac through accessibility features, and advises granting it only to apps you know and trust (<a href="https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac" target="_blank" rel="noopener">Apple: allow accessibility apps to access your Mac</a>). If you want the background on who publishes Hidden Bar and what the project says about privacy, see our guide on <a href="/is-hidden-bar-mac-safe/">is Hidden Bar safe for Mac</a>.</p>
+
+<h2>Step 4: Check where Hidden Bar and your icons are</h2>
+
+<p>If the direct build is installed and allowed in Accessibility, but clicking the arrow still hides nothing, check these points from the manual:</p>
+
+<ul>
+<li><strong>Run Hidden Bar from /Applications.</strong> The manual says macOS only recognizes that copy as Hidden Bar, and &#8220;a copy anywhere else hides its own arrow.&#8221; If it runs from Downloads, use the &#8220;Move to Applications&#8221; offer.</li>
+
+<li><strong>Put the icons to hide on the left of the arrow.</strong> On the macOS 27 direct build, the arrow itself is the boundary and there is no &#8220;|&#8221; separator. Command-drag icons to the left of the arrow to hide them when collapsed, and to the right to keep them visible. If every icon sits right of the arrow, there is nothing left to hide.</li>
+
+<li><strong>Remember hiding is per app.</strong> An app with several icons hides or shows them together. If any of its icons is right of the arrow, all of them stay visible; to hide the app, Command-drag every one of its icons left of the arrow.</li>
+
+<li><strong>Use the note under the arrow.</strong> Since version 1.13.3, when a click on the arrow or the hotkey hides nothing on the macOS 27 direct build, a short note under the arrow says why. The manual lists four reasons: Hidden Bar runs outside Applications; an icon right of the arrow that macOS would hide anyway, with the pause switch on; Accessibility is off; or every icon sits right of the arrow.</li>
+
+</ul>
+
+<h2>Some icons stay hidden even when you want them visible</h2>
+
+<p>A different complaint is that Hidden Bar hides icons, but some items you want to keep, such as Focus or iStat Menus, disappear when the bar collapses. The project&#8217;s macOS 27 known-limits page, last checked by the project on Hidden Bar 1.13.4 and macOS 27.2.1, explains why (<a href="https://github.com/consolelabs/hidden/blob/develop/docs/macos27-known-limits.md" target="_blank" rel="noopener">Hidden Bar: macOS 27 known limits</a>):</p>
+
+<ul>
+<li><strong>macOS hides some of its own items whenever any app hides menu bar icons.</strong> The page lists Focus, Now Playing, Camera controls, Live Activities, User, Siri and Stage Manager. Hidden Bar asks macOS to keep them visible, and macOS ignores the request.</li>
+
+<li><strong>macOS 27 also ignores that request for third-party apps that run from outside the system Applications folder.</strong> Only <em>/Applications</em> and folders inside it count; <em>~/Applications</em>, Downloads and <em>~/Library/Application Support</em> do not. iStat Menus 7 is the common case: the app is in /Applications, but its menu bar part runs from Application Support, so macOS hides it.</li>
+
+</ul>
+
+<p>The workaround is a pause switch: <strong>Settings &gt; Advanced &gt; &#8220;Pause hiding while macOS shows Now Playing, Focus and similar items&#8221;</strong> (called &#8220;Show all icons while macOS hides one right of the arrow&#8221; in 1.13.0). It is off by default. While one of those items shows, Hidden Bar hides nothing, so the item stays visible, but your other icons stay visible too for as long as the item is on screen. With iStat Menus, that means for as long as iStat runs. If you want iStat hidden like the rest, the page says to leave the switch off and put iStat left of the arrow. For an app you control that runs from <em>~/Applications</em>, the page says to move it to <em>/Applications</em> and relaunch it.</p>
+
+<p>To see which apps are affected on your Mac, look in Settings &gt; Advanced: after a collapse where macOS hid an allowed app, Hidden Bar lists it under the pause switch (&#8220;Seen on this Mac: &#8230;&#8221;). There is one limit to the workaround: if an item appears while the bar is already collapsed, such as a scheduled Focus turning on, it stays hidden until the next expand.</p>
+
+<h2>Other macOS 27 behaviors that can look like a bug</h2>
+
+<ul>
+<li><strong>The bar expands for a moment when you click the clock.</strong> macOS ignores clicks on the clock while icons are hidden, so Hidden Bar lifts its hiding for that click, opens Notification Center, and collapses again about a second after the panel closes. The known-limits page says this is not a click Hidden Bar catches by mistake.</li>
+
+<li><strong>The whole bar shows while the microphone or camera is in use.</strong> Native hiding also hides the menu bar capsule that names the app using the microphone or camera, so while any app uses them, Hidden Bar stops hiding and shows the whole bar, then hides again when that stops. The manual says screen recording is not covered.</li>
+
+<li><strong>An app that starts while the bar is collapsed</strong> shows in the section it was in last time, or stays visible if Hidden Bar has never seen it. With Pinned sections on (a beta that is on by default), an app seen for the first time starts visible, and Settings &gt; Icons lets you choose Visible, Hidden or Always hidden for each app.</li>
+
+<li><strong>An icon with no bundle identifier</strong>, such as a script run by an interpreter or some helpers, cannot be kept visible on macOS 27, according to the manual.</li>
+
+<li><strong>A second arrow, «, appears when you expand.</strong> This means the revealed icons do not all fit, so macOS puts some into its own « button. The manual says macOS offers no setting to turn this off; click « to see them.</li>
+
+<li><strong>A macOS update could break hiding.</strong> The v1.11.1 release notes say the direct build &#8220;relies on a private Apple framework, so a macOS update could break it,&#8221; and that if that happens, Hidden Bar leaves the bar expanded rather than hiding the wrong things.</li>
+
+</ul>
+
+<h2>Keep the direct build up to date</h2>
+
+<p>The direct build updates itself. The v1.11.2 release notes say that from that version on, the app updates itself through Sparkle, with &#8220;Check for Updates&#8230;&#8221; in the context menu (<a href="https://github.com/consolelabs/hidden/releases/tag/v1.11.2" target="_blank" rel="noopener">Hidden Bar v1.11.2 release notes</a>). Releases since then include macOS 27 fixes: v1.13.2 fixed hiding when Hidden Bar starts with an already overflowing menu bar, and v1.13.3 fixed hidden icons reappearing when macOS refused an updated hide list after an app started (<a href="https://github.com/consolelabs/hidden/releases" target="_blank" rel="noopener">Hidden Bar releases</a>). If you installed with Homebrew, <em>brew upgrade &#8211;cask hiddenbar</em> updates the cask.</p>
+
+<p>Some recent GitHub issues describe other problems on macOS 27, such as icons of apps launched after Hidden Bar not being detected until Hidden Bar is relaunched (issue #618, closed) and new Live Activities in macOS 27.3 being hidden (issue #610, open). These are user reports, not statements in the project documentation, so treat them as reports rather than confirmed limits.</p>
+
+<h2>If you are on macOS 26 or earlier</h2>
+
+<p>The App Store limitation is specific to macOS 27. The listing says the App Store version works on macOS 13 to macOS 26. If icons seem to have disappeared on an older macOS, other causes are more likely, such as a system icon turned off in Menu Bar settings or an icon removed with Command-drag; see our guides on <a href="/menu-bar-icons-missing-mac/">menu bar icons missing on Mac</a> and <a href="/how-to-hide-menu-bar-icons-mac/">how to hide menu bar icons on Mac</a>. If you are choosing between menu bar apps, our comparison of <a href="/hidden-bar-vs-ice-mac/">Hidden Bar vs Ice</a> covers macOS 27 support for both.</p>
+
+<h2>Quick checklist</h2>
+
+<ol>
+<li>Confirm your Mac runs macOS 27 (Apple menu &gt; About This Mac).</li>
+
+<li>Open Hidden Bar Settings and read the status card on the General tab.</li>
+
+<li>If it is the App Store build, quit it, move it to the Trash, and install the direct build from GitHub or Homebrew.</li>
+
+<li>Import your settings, or restore them later from Settings &gt; Advanced.</li>
+
+<li>Allow Hidden Bar in Privacy &amp; Security &gt; Accessibility.</li>
+
+<li>Keep Hidden Bar in /Applications, and Command-drag icons to hide to the left of the arrow.</li>
+
+<li>If Focus, Now Playing or iStat Menus disappear, decide whether to turn on the pause switch.</li>
+
+</ol>
+
+<h2>FAQ</h2>
+
+<p><strong>Why did Hidden Bar stop hiding icons after I updated to macOS 27?</strong><br>Most likely you have the Mac App Store version. The README says the App Store build is sandboxed and cannot hide icons on macOS 27, and the App Store listing says the sandbox blocks it. The direct build from GitHub or Homebrew hides icons natively on macOS 27.</p>
+
+<p><strong>How do I switch from the App Store version of Hidden Bar to the direct build?</strong><br>Quit the App Store version and move /Applications/Hidden Bar.app to the Trash, install the direct build with brew install &#8211;cask hiddenbar or from GitHub Releases, then open it. On first launch it offers to import your settings from the App Store version.</p>
+
+<p><strong>Will I lose my Hidden Bar settings when I switch?</strong><br>Not if you import them. The manual says Import copies every Hidden Bar setting, including Open Hidden Bar at login. If you skipped the offer, Settings > Advanced > Restore settings from the App Store version can copy them back later, as long as the App Store settings or the saved backup can be read.</p>
+
+<p><strong>Why does the direct build of Hidden Bar not hide icons on macOS 27?</strong><br>Check that Hidden Bar is allowed in System Settings > Privacy &#038; Security > Accessibility, because without it the bar stays expanded. Also make sure it runs from /Applications and that the icons you want hidden are Command-dragged to the left of the arrow.</p>
+
+<p><strong>Why do Focus, Now Playing or iStat Menus stay hidden on macOS 27?</strong><br>macOS 27 hides some of its own items, and third-party apps that run from outside /Applications, whenever any app hides menu bar icons. Settings > Advanced > &#8220;Pause hiding while macOS shows Now Playing, Focus and similar items&#8221; keeps them visible, but then nothing is hidden while they show.</p>
+
+<p><strong>Does the App Store version of Hidden Bar work on macOS 26 or earlier?</strong><br>Yes. The App Store listing says that on macOS 13 to macOS 26, the App Store version works as described, and that the limitation applies on macOS 27.</p>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did Hidden Bar stop hiding icons after I updated to macOS 27?", "acceptedAnswer": {"@type": "Answer", "text": "Most likely you have the Mac App Store version. The README says the App Store build is sandboxed and cannot hide icons on macOS 27, and the App Store listing says the sandbox blocks it. The direct build from GitHub or Homebrew hides icons natively on macOS 27."}}, {"@type": "Question", "name": "How do I switch from the App Store version of Hidden Bar to the direct build?", "acceptedAnswer": {"@type": "Answer", "text": "Quit the App Store version and move /Applications/Hidden Bar.app to the Trash, install the direct build with brew install --cask hiddenbar or from GitHub Releases, then open it. On first launch it offers to import your settings from the App Store version."}}, {"@type": "Question", "name": "Will I lose my Hidden Bar settings when I switch?", "acceptedAnswer": {"@type": "Answer", "text": "Not if you import them. The manual says Import copies every Hidden Bar setting, including Open Hidden Bar at login. If you skipped the offer, Settings > Advanced > Restore settings from the App Store version can copy them back later, as long as the App Store settings or the saved backup can be read."}}, {"@type": "Question", "name": "Why does the direct build of Hidden Bar not hide icons on macOS 27?", "acceptedAnswer": {"@type": "Answer", "text": "Check that Hidden Bar is allowed in System Settings > Privacy & Security > Accessibility, because without it the bar stays expanded. Also make sure it runs from /Applications and that the icons you want hidden are Command-dragged to the left of the arrow."}}, {"@type": "Question", "name": "Why do Focus, Now Playing or iStat Menus stay hidden on macOS 27?", "acceptedAnswer": {"@type": "Answer", "text": "macOS 27 hides some of its own items, and third-party apps that run from outside /Applications, whenever any app hides menu bar icons. Settings > Advanced > \"Pause hiding while macOS shows Now Playing, Focus and similar items\" keeps them visible, but then nothing is hidden while they show."}}, {"@type": "Question", "name": "Does the App Store version of Hidden Bar work on macOS 26 or earlier?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The App Store listing says that on macOS 13 to macOS 26, the App Store version works as described, and that the limitation applies on macOS 27."}}]}</script>
+
+<p><strong>Related guides:</strong> <a href="/hidden-bar-presentation-mode-mac/">Hidden Bar Presentation Mode on Mac</a> · <a href="/hidden-bar-accessibility-permission-mac/">Hidden Bar Accessibility permission on Mac</a> · <a href="/how-to-uninstall-hidden-bar-mac/">How to uninstall Hidden Bar on Mac</a> · <a href="/ice-not-working-macos-27/">Ice not working on macOS 27?</a> · <a href="/is-hidden-bar-mac-safe/">Is Hidden Bar safe for Mac?</a> · <a href="/menu-bar-icons-missing-mac/">Menu bar icons missing on Mac</a> · <a href="/how-to-hide-menu-bar-icons-mac/">How to hide menu bar icons on Mac</a> · <a href="/hidden-bar-vs-ice-mac/">Hidden Bar vs Ice</a></p>
+
+<p><em>Sources: <a href="https://github.com/consolelabs/hidden" target="_blank" rel="noopener">Hidden Bar on GitHub (consolelabs/hidden)</a>, <a href="https://github.com/consolelabs/hidden#readme" target="_blank" rel="noopener">Hidden Bar README</a>, <a href="https://github.com/consolelabs/hidden/releases" target="_blank" rel="noopener">Hidden Bar releases</a>, <a href="https://github.com/consolelabs/hidden/releases/tag/v1.13.4" target="_blank" rel="noopener">Hidden Bar v1.13.4 release</a>, <a href="https://github.com/consolelabs/hidden/releases/tag/v1.11.2" target="_blank" rel="noopener">Hidden Bar v1.11.2 release</a>, <a href="https://github.com/consolelabs/hidden/releases/tag/v1.11.1" target="_blank" rel="noopener">Hidden Bar v1.11.1 release</a>, <a href="https://github.com/consolelabs/hidden/blob/develop/docs/MANUAL.md" target="_blank" rel="noopener">Hidden Bar manual</a>, <a href="https://github.com/consolelabs/hidden/blob/develop/docs/macos27-known-limits.md" target="_blank" rel="noopener">Hidden Bar: macOS 27 known limits</a>, <a href="https://github.com/consolelabs/hidden/blob/develop/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Hidden Bar architecture notes</a>, <a href="https://apps.apple.com/us/app/hidden-bar/id1452453066?mt=12" target="_blank" rel="noopener">Hidden Bar on the Mac App Store</a>, <a href="https://formulae.brew.sh/cask/hiddenbar" target="_blank" rel="noopener">Homebrew: hiddenbar</a>, <a href="https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac" target="_blank" rel="noopener">Apple Mac User Guide: Allow accessibility apps to access your Mac</a>, <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac" target="_blank" rel="noopener">Apple Mac User Guide: Open a Mac app from an unknown developer</a>, <a href="https://support.apple.com/en-us/109033" target="_blank" rel="noopener">Apple Support: Find out which macOS your Mac is using</a>. Checked December 14, 2026.</em></p></div></article></main><footer class="site-footer"><div class="wrap"><p class="footer-brand">Impulsblog</p><p>An independent guide to VPNs, antivirus software, password managers and everyday digital safety. Clear tradeoffs, no marketing copy.</p><nav class="footer-nav" aria-label="Footer"><a href="/how-we-review/">How We Review</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><p class="footer-fine">© 2026 Impulsblog. All rights reserved.</p></div></footer></body></html>
